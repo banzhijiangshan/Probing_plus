@@ -1,0 +1,959 @@
+    Updating `rsproxy-sparse` index
+ Downloading crates ...
+  Downloaded anstream v0.6.18 (registry `rsproxy-sparse`)
+  Downloaded bitflags v1.3.2 (registry `rsproxy-sparse`)
+  Downloaded aho-corasick v1.1.3 (registry `rsproxy-sparse`)
+  Downloaded icu_provider_macros v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded axum-core v0.5.2 (registry `rsproxy-sparse`)
+  Downloaded android_system_properties v0.1.5 (registry `rsproxy-sparse`)
+  Downloaded allocator-api2 v0.2.21 (registry `rsproxy-sparse`)
+  Downloaded libm v0.2.13 (registry `rsproxy-sparse`)
+  Downloaded anstyle v1.0.10 (registry `rsproxy-sparse`)
+  Downloaded bitflags v2.9.0 (registry `rsproxy-sparse`)
+  Downloaded bigdecimal v0.4.10 (registry `rsproxy-sparse`)
+  Downloaded darling v0.20.11 (registry `rsproxy-sparse`)
+  Downloaded arrow-ipc v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded icu_normalizer v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded clap_lex v0.7.4 (registry `rsproxy-sparse`)
+  Downloaded bincode v1.3.3 (registry `rsproxy-sparse`)
+  Downloaded cast v0.3.0 (registry `rsproxy-sparse`)
+  Downloaded ciborium-io v0.2.2 (registry `rsproxy-sparse`)
+  Downloaded camino v1.1.10 (registry `rsproxy-sparse`)
+  Downloaded block-buffer v0.10.4 (registry `rsproxy-sparse`)
+  Downloaded anstyle-parse v0.2.6 (registry `rsproxy-sparse`)
+  Downloaded tungstenite v0.26.2 (registry `rsproxy-sparse`)
+  Downloaded chacha20 v0.10.1 (registry `rsproxy-sparse`)
+  Downloaded atty v0.2.14 (registry `rsproxy-sparse`)
+  Downloaded litemap v0.7.5 (registry `rsproxy-sparse`)
+  Downloaded nu-ansi-term v0.50.1 (registry `rsproxy-sparse`)
+  Downloaded idna_adapter v1.2.0 (registry `rsproxy-sparse`)
+  Downloaded core-foundation v0.9.4 (registry `rsproxy-sparse`)
+  Downloaded cpp_demangle v0.4.4 (registry `rsproxy-sparse`)
+  Downloaded instant v0.1.13 (registry `rsproxy-sparse`)
+  Downloaded backtrace v0.3.74 (registry `rsproxy-sparse`)
+  Downloaded addr2line v0.24.2 (registry `rsproxy-sparse`)
+  Downloaded adler2 v2.0.0 (registry `rsproxy-sparse`)
+  Downloaded tower-layer v0.3.3 (registry `rsproxy-sparse`)
+  Downloaded icu_normalizer_data v1.5.1 (registry `rsproxy-sparse`)
+  Downloaded tokio-tungstenite v0.26.2 (registry `rsproxy-sparse`)
+  Downloaded ahash v0.8.11 (registry `rsproxy-sparse`)
+  Downloaded crossbeam-utils v0.8.21 (registry `rsproxy-sparse`)
+  Downloaded core-foundation-sys v0.8.7 (registry `rsproxy-sparse`)
+  Downloaded axum-macros v0.5.0 (registry `rsproxy-sparse`)
+  Downloaded anes v0.1.6 (registry `rsproxy-sparse`)
+  Downloaded criterion-plot v0.5.0 (registry `rsproxy-sparse`)
+  Downloaded arrow v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded arrow-array v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded cfg_aliases v0.2.1 (registry `rsproxy-sparse`)
+  Downloaded clap_builder v4.5.38 (registry `rsproxy-sparse`)
+  Downloaded icu_properties v1.5.1 (registry `rsproxy-sparse`)
+  Downloaded criterion v0.6.0 (registry `rsproxy-sparse`)
+  Downloaded lz4_flex v0.13.0 (registry `rsproxy-sparse`)
+  Downloaded axum v0.8.3 (registry `rsproxy-sparse`)
+  Downloaded matchit v0.8.4 (registry `rsproxy-sparse`)
+  Downloaded itertools v0.13.0 (registry `rsproxy-sparse`)
+  Downloaded clap_lex v0.2.4 (registry `rsproxy-sparse`)
+  Downloaded arrow-row v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded arrow-json v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded cargo_metadata v0.19.2 (registry `rsproxy-sparse`)
+  Downloaded itoa v1.0.15 (registry `rsproxy-sparse`)
+  Downloaded js-sys v0.3.77 (registry `rsproxy-sparse`)
+  Downloaded base64 v0.22.1 (registry `rsproxy-sparse`)
+  Downloaded memoffset v0.9.1 (registry `rsproxy-sparse`)
+  Downloaded arrow-csv v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded is_terminal_polyfill v1.70.1 (registry `rsproxy-sparse`)
+  Downloaded clap_derive v4.5.32 (registry `rsproxy-sparse`)
+  Downloaded dashmap v6.1.0 (registry `rsproxy-sparse`)
+  Downloaded csv v1.3.1 (registry `rsproxy-sparse`)
+  Downloaded prettyplease v0.2.37 (registry `rsproxy-sparse`)
+  Downloaded better_io v0.1.0 (registry `rsproxy-sparse`)
+  Downloaded anstyle-query v1.1.2 (registry `rsproxy-sparse`)
+  Downloaded cookie v0.18.1 (registry `rsproxy-sparse`)
+  Downloaded phf v0.12.1 (registry `rsproxy-sparse`)
+  Downloaded num-complex v0.4.6 (registry `rsproxy-sparse`)
+  Downloaded cc v1.2.64 (registry `rsproxy-sparse`)
+  Downloaded plotters-svg v0.3.7 (registry `rsproxy-sparse`)
+  Downloaded core-graphics-types v0.1.3 (registry `rsproxy-sparse`)
+  Downloaded linux-raw-sys v0.9.4 (registry `rsproxy-sparse`)
+  Downloaded pkg-config v0.3.33 (registry `rsproxy-sparse`)
+  Downloaded crossterm v0.28.1 (registry `rsproxy-sparse`)
+  Downloaded bytes v1.11.1 (registry `rsproxy-sparse`)
+  Downloaded crossbeam-epoch v0.9.18 (registry `rsproxy-sparse`)
+  Downloaded num_threads v0.1.7 (registry `rsproxy-sparse`)
+  Downloaded block v0.1.6 (registry `rsproxy-sparse`)
+  Downloaded libc v0.2.186 (registry `rsproxy-sparse`)
+  Downloaded pin-project-internal v1.1.10 (registry `rsproxy-sparse`)
+  Downloaded parking_lot_core v0.8.6 (registry `rsproxy-sparse`)
+  Downloaded byteorder v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded include_dir_macros v0.7.4 (registry `rsproxy-sparse`)
+  Downloaded write16 v1.0.0 (registry `rsproxy-sparse`)
+  Downloaded csv-core v0.1.12 (registry `rsproxy-sparse`)
+  Downloaded arrow-ord v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded rustc_version v0.4.1 (registry `rsproxy-sparse`)
+  Downloaded base64 v0.21.7 (registry `rsproxy-sparse`)
+  Downloaded arrow-cast v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded oorandom v11.1.5 (registry `rsproxy-sparse`)
+  Downloaded num-integer v0.1.46 (registry `rsproxy-sparse`)
+  Downloaded cargo-platform v0.1.9 (registry `rsproxy-sparse`)
+  Downloaded const-random v0.1.18 (registry `rsproxy-sparse`)
+  Downloaded ciborium-ll v0.2.2 (registry `rsproxy-sparse`)
+  Downloaded bytecount v0.6.8 (registry `rsproxy-sparse`)
+  Downloaded itertools v0.14.0 (registry `rsproxy-sparse`)
+  Downloaded portable-atomic-util v0.2.4 (registry `rsproxy-sparse`)
+  Downloaded miniz_oxide v0.8.8 (registry `rsproxy-sparse`)
+  Downloaded idna v1.1.0 (registry `rsproxy-sparse`)
+  Downloaded id-arena v2.3.0 (registry `rsproxy-sparse`)
+  Downloaded darling_core v0.23.0 (registry `rsproxy-sparse`)
+  Downloaded mio v1.2.0 (registry `rsproxy-sparse`)
+  Downloaded utf8-zero v0.8.1 (registry `rsproxy-sparse`)
+  Downloaded memmap2 v0.9.5 (registry `rsproxy-sparse`)
+  Downloaded plotters-backend v0.3.7 (registry `rsproxy-sparse`)
+  Downloaded memoffset v0.7.1 (registry `rsproxy-sparse`)
+  Downloaded cfg-if v1.0.0 (registry `rsproxy-sparse`)
+  Downloaded lexical-core v1.0.5 (registry `rsproxy-sparse`)
+  Downloaded num-derive v0.3.3 (registry `rsproxy-sparse`)
+  Downloaded plotters v0.3.7 (registry `rsproxy-sparse`)
+  Downloaded futures-io v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded cpp_demangle v0.5.1 (registry `rsproxy-sparse`)
+  Downloaded jiff-static v0.2.10 (registry `rsproxy-sparse`)
+  Downloaded crossterm_winapi v0.9.1 (registry `rsproxy-sparse`)
+  Downloaded cpufeatures v0.2.17 (registry `rsproxy-sparse`)
+  Downloaded const-random-macro v0.1.16 (registry `rsproxy-sparse`)
+  Downloaded log v0.4.27 (registry `rsproxy-sparse`)
+  Downloaded chrono-tz v0.10.4 (registry `rsproxy-sparse`)
+  Downloaded tracing-core v0.1.33 (registry `rsproxy-sparse`)
+  Downloaded lazy_static v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded futures-macro v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded parking_lot v0.11.2 (registry `rsproxy-sparse`)
+  Downloaded icu_properties_data v1.5.1 (registry `rsproxy-sparse`)
+  Downloaded form_urlencoded v1.2.2 (registry `rsproxy-sparse`)
+  Downloaded unicase v2.8.1 (registry `rsproxy-sparse`)
+  Downloaded pco v0.4.2 (registry `rsproxy-sparse`)
+  Downloaded num-conv v0.1.0 (registry `rsproxy-sparse`)
+  Downloaded darling_macro v0.23.0 (registry `rsproxy-sparse`)
+  Downloaded windows_x86_64_gnu v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded phf_shared v0.12.1 (registry `rsproxy-sparse`)
+  Downloaded thiserror-impl v1.0.69 (registry `rsproxy-sparse`)
+  Downloaded ppv-lite86 v0.2.21 (registry `rsproxy-sparse`)
+  Downloaded memchr v2.8.0 (registry `rsproxy-sparse`)
+  Downloaded litrs v0.4.1 (registry `rsproxy-sparse`)
+  Downloaded unicode-width v0.2.0 (registry `rsproxy-sparse`)
+  Downloaded rustix v1.0.5 (registry `rsproxy-sparse`)
+  Downloaded thiserror-impl v2.0.12 (registry `rsproxy-sparse`)
+  Downloaded uuid v1.23.1 (registry `rsproxy-sparse`)
+  Downloaded wasi v0.14.2+wasi-0.2.4 (registry `rsproxy-sparse`)
+  Downloaded lexical-write-integer v1.0.5 (registry `rsproxy-sparse`)
+  Downloaded derive_builder_core v0.20.2 (registry `rsproxy-sparse`)
+  Downloaded wasm-encoder v0.244.0 (registry `rsproxy-sparse`)
+  Downloaded tracing-attributes v0.1.28 (registry `rsproxy-sparse`)
+  Downloaded fs2 v0.4.3 (registry `rsproxy-sparse`)
+  Downloaded foreign-types-shared v0.3.1 (registry `rsproxy-sparse`)
+  Downloaded want v0.3.1 (registry `rsproxy-sparse`)
+  Downloaded zerovec v0.10.4 (registry `rsproxy-sparse`)
+  Downloaded papergrid v0.17.0 (registry `rsproxy-sparse`)
+  Downloaded os_str_bytes v6.6.1 (registry `rsproxy-sparse`)
+  Downloaded winapi v0.3.9 (registry `rsproxy-sparse`)
+  Downloaded wasm-bindgen-macro v0.2.100 (registry `rsproxy-sparse`)
+  Downloaded nonblock v0.1.0 (registry `rsproxy-sparse`)
+  Downloaded rustls v0.23.34 (registry `rsproxy-sparse`)
+  Downloaded wit-bindgen-rust-macro v0.51.0 (registry `rsproxy-sparse`)
+  Downloaded either v1.15.0 (registry `rsproxy-sparse`)
+  Downloaded datafusion v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded ureq-proto v0.6.0 (registry `rsproxy-sparse`)
+  Downloaded wasm-metadata v0.244.0 (registry `rsproxy-sparse`)
+  Downloaded pyo3-macros-backend v0.29.0 (registry `rsproxy-sparse`)
+  Downloaded pyo3-macros v0.29.0 (registry `rsproxy-sparse`)
+  Downloaded num-rational v0.4.2 (registry `rsproxy-sparse`)
+  Downloaded walkdir v2.5.0 (registry `rsproxy-sparse`)
+  Downloaded rustversion v1.0.20 (registry `rsproxy-sparse`)
+  Downloaded itertools v0.10.5 (registry `rsproxy-sparse`)
+  Downloaded hashbrown v0.14.5 (registry `rsproxy-sparse`)
+  Downloaded hashbrown v0.12.3 (registry `rsproxy-sparse`)
+  Downloaded object v0.36.7 (registry `rsproxy-sparse`)
+  Downloaded pyo3-build-config v0.29.0 (registry `rsproxy-sparse`)
+  Downloaded futures-executor v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded signal-hook-registry v1.4.5 (registry `rsproxy-sparse`)
+  Downloaded crossbeam-deque v0.8.6 (registry `rsproxy-sparse`)
+  Downloaded async-trait v0.1.89 (registry `rsproxy-sparse`)
+  Downloaded http-body v1.0.1 (registry `rsproxy-sparse`)
+  Downloaded reedline v0.43.0 (registry `rsproxy-sparse`)
+  Downloaded schemars v1.2.1 (registry `rsproxy-sparse`)
+  Downloaded sync_wrapper v1.0.2 (registry `rsproxy-sparse`)
+  Downloaded pyo3 v0.29.0 (registry `rsproxy-sparse`)
+  Downloaded wit-bindgen v0.51.0 (registry `rsproxy-sparse`)
+  Downloaded wasm-bindgen-futures v0.4.50 (registry `rsproxy-sparse`)
+  Downloaded dyn-clone v1.0.20 (registry `rsproxy-sparse`)
+  Downloaded chrono v0.4.44 (registry `rsproxy-sparse`)
+  Downloaded regex-automata v0.4.14 (registry `rsproxy-sparse`)
+  Downloaded zerocopy-derive v0.7.35 (registry `rsproxy-sparse`)
+  Downloaded sse-stream v0.2.3 (registry `rsproxy-sparse`)
+  Downloaded datafusion-pruning v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded futures-channel v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded tokio-stream v0.1.18 (registry `rsproxy-sparse`)
+  Downloaded wasip3 v0.4.0+wasi-0.3.0-rc-2026-01-06 (registry `rsproxy-sparse`)
+  Downloaded windows_aarch64_msvc v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded unicode-ident v1.0.18 (registry `rsproxy-sparse`)
+  Downloaded rayon v1.10.0 (registry `rsproxy-sparse`)
+  Downloaded datafusion-functions-window-common v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded twox-hash v2.1.2 (registry `rsproxy-sparse`)
+  Downloaded http-body-util v0.1.3 (registry `rsproxy-sparse`)
+  Downloaded windows_x86_64_msvc v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded once_cell v1.21.3 (registry `rsproxy-sparse`)
+  Downloaded redox_syscall v0.5.11 (registry `rsproxy-sparse`)
+  Downloaded ryu v1.0.20 (registry `rsproxy-sparse`)
+  Downloaded pin-utils v0.1.0 (registry `rsproxy-sparse`)
+  Downloaded pulldown-cmark v0.13.0 (registry `rsproxy-sparse`)
+  Downloaded glob v0.3.2 (registry `rsproxy-sparse`)
+  Downloaded url v2.5.8 (registry `rsproxy-sparse`)
+  Downloaded ref-cast-impl v1.0.25 (registry `rsproxy-sparse`)
+  Downloaded signal-hook v0.3.18 (registry `rsproxy-sparse`)
+  Downloaded utf8_iter v1.0.4 (registry `rsproxy-sparse`)
+  Downloaded wasi v0.11.0+wasi-snapshot-preview1 (registry `rsproxy-sparse`)
+  Downloaded datafusion-expr v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded rand v0.10.1 (registry `rsproxy-sparse`)
+  Downloaded rmcp-macros v1.8.0 (registry `rsproxy-sparse`)
+  Downloaded zeroize v1.8.2 (registry `rsproxy-sparse`)
+  Downloaded utf-8 v0.7.6 (registry `rsproxy-sparse`)
+  Downloaded fastrand v2.3.0 (registry `rsproxy-sparse`)
+  Downloaded target-lexicon v0.13.5 (registry `rsproxy-sparse`)
+  Downloaded hyper-util v0.1.11 (registry `rsproxy-sparse`)
+  Downloaded datafusion-functions-aggregate-common v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded unicode-xid v0.2.6 (registry `rsproxy-sparse`)
+  Downloaded datafusion-physical-plan v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded r-efi v6.0.0 (registry `rsproxy-sparse`)
+  Downloaded serde_derive v1.0.228 (registry `rsproxy-sparse`)
+  Downloaded slab v0.4.9 (registry `rsproxy-sparse`)
+  Downloaded rmcp v1.8.0 (registry `rsproxy-sparse`)
+  Downloaded datafusion-common-runtime v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded icu_locid_transform_data v1.5.1 (registry `rsproxy-sparse`)
+  Downloaded zerocopy v0.7.35 (registry `rsproxy-sparse`)
+  Downloaded datafusion-functions-aggregate v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded memoffset v0.8.0 (registry `rsproxy-sparse`)
+  Downloaded getrandom v0.2.16 (registry `rsproxy-sparse`)
+  Downloaded schemars_derive v1.2.1 (registry `rsproxy-sparse`)
+  Downloaded jiff v0.2.10 (registry `rsproxy-sparse`)
+  Downloaded tokio-macros v2.7.0 (registry `rsproxy-sparse`)
+  Downloaded version_check v0.9.5 (registry `rsproxy-sparse`)
+  Downloaded env_logger v0.11.8 (registry `rsproxy-sparse`)
+  Downloaded datafusion-optimizer v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded nix v0.31.3 (registry `rsproxy-sparse`)
+  Downloaded windows-implement v0.60.0 (registry `rsproxy-sparse`)
+  Downloaded sled v0.34.7 (registry `rsproxy-sparse`)
+  Downloaded icu_locid_transform v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded heck v0.5.0 (registry `rsproxy-sparse`)
+  Downloaded paste v1.0.15 (registry `rsproxy-sparse`)
+  Downloaded clap v4.5.38 (registry `rsproxy-sparse`)
+  Downloaded winapi-i686-pc-windows-gnu v0.4.0 (registry `rsproxy-sparse`)
+  Downloaded dtor-proc-macro v0.0.5 (registry `rsproxy-sparse`)
+  Downloaded windows-link v0.1.1 (registry `rsproxy-sparse`)
+  Downloaded datafusion-physical-expr-common v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded icu_collections v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded unicode-segmentation v1.12.0 (registry `rsproxy-sparse`)
+  Downloaded testing_table v0.3.0 (registry `rsproxy-sparse`)
+  Downloaded rustls-webpki v0.103.8 (registry `rsproxy-sparse`)
+  Downloaded rand_core v0.6.4 (registry `rsproxy-sparse`)
+  Downloaded http v1.3.1 (registry `rsproxy-sparse`)
+  Downloaded strum_macros v0.24.3 (registry `rsproxy-sparse`)
+  Downloaded quote v1.0.45 (registry `rsproxy-sparse`)
+  Downloaded rustls-pki-types v1.13.0 (registry `rsproxy-sparse`)
+  Downloaded strsim v0.10.0 (registry `rsproxy-sparse`)
+  Downloaded rand_core v0.10.1 (registry `rsproxy-sparse`)
+  Downloaded web-time v1.1.0 (registry `rsproxy-sparse`)
+  Downloaded tokio v1.52.3 (registry `rsproxy-sparse`)
+  Downloaded futures v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded windows_i686_gnu v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded futures-core v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded ref-cast v1.0.25 (registry `rsproxy-sparse`)
+  Downloaded windows_i686_msvc v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded darling_macro v0.20.11 (registry `rsproxy-sparse`)
+  Downloaded zerocopy-derive v0.8.48 (registry `rsproxy-sparse`)
+  Downloaded arrow-select v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded wit-bindgen v0.57.1 (registry `rsproxy-sparse`)
+  Downloaded find-msvc-tools v0.1.9 (registry `rsproxy-sparse`)
+  Downloaded datafusion-execution v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded zerofrom-derive v0.1.6 (registry `rsproxy-sparse`)
+  Downloaded rand_chacha v0.9.0 (registry `rsproxy-sparse`)
+  Downloaded windows-sys v0.52.0 (registry `rsproxy-sparse`)
+  Downloaded foldhash v0.2.0 (registry `rsproxy-sparse`)
+  Downloaded iana-time-zone v0.1.63 (registry `rsproxy-sparse`)
+  Downloaded thiserror v1.0.69 (registry `rsproxy-sparse`)
+  Downloaded serde v1.0.228 (registry `rsproxy-sparse`)
+  Downloaded datafusion-catalog-listing v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded ctor v0.4.2 (registry `rsproxy-sparse`)
+  Downloaded strip-ansi-escapes v0.2.1 (registry `rsproxy-sparse`)
+  Downloaded windows_i686_gnullvm v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded fxhash v0.2.1 (registry `rsproxy-sparse`)
+  Downloaded wit-parser v0.244.0 (registry `rsproxy-sparse`)
+  Downloaded httpdate v1.0.3 (registry `rsproxy-sparse`)
+  Downloaded icu_locid v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded tabled v0.20.0 (registry `rsproxy-sparse`)
+  Downloaded data-encoding v2.9.0 (registry `rsproxy-sparse`)
+  Downloaded tempfile v3.19.1 (registry `rsproxy-sparse`)
+  Downloaded rand_core v0.9.3 (registry `rsproxy-sparse`)
+  Downloaded ureq v3.3.0 (registry `rsproxy-sparse`)
+  Downloaded writeable v0.5.5 (registry `rsproxy-sparse`)
+  Downloaded datafusion-physical-optimizer v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded futures-util v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded tower v0.5.2 (registry `rsproxy-sparse`)
+  Downloaded getrandom v0.3.2 (registry `rsproxy-sparse`)
+  Downloaded dtor v0.0.6 (registry `rsproxy-sparse`)
+  Downloaded bumpalo v3.17.0 (registry `rsproxy-sparse`)
+  Downloaded heck v0.4.1 (registry `rsproxy-sparse`)
+  Downloaded smallvec v1.15.0 (registry `rsproxy-sparse`)
+  Downloaded datafusion-expr-common v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded rand v0.9.1 (registry `rsproxy-sparse`)
+  Downloaded wit-bindgen-core v0.51.0 (registry `rsproxy-sparse`)
+  Downloaded httparse v1.10.1 (registry `rsproxy-sparse`)
+  Downloaded tiny-keccak v2.0.2 (registry `rsproxy-sparse`)
+  Downloaded vergen v9.0.6 (registry `rsproxy-sparse`)
+  Downloaded yoke-derive v0.7.5 (registry `rsproxy-sparse`)
+  Downloaded utf8-width v0.1.7 (registry `rsproxy-sparse`)
+  Downloaded sha1 v0.10.6 (registry `rsproxy-sparse`)
+  Downloaded windows-targets v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded windows-result v0.3.2 (registry `rsproxy-sparse`)
+  Downloaded humantime v2.2.0 (registry `rsproxy-sparse`)
+  Downloaded scopeguard v1.2.0 (registry `rsproxy-sparse`)
+  Downloaded arrow-string v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded document-features v0.2.11 (registry `rsproxy-sparse`)
+  Downloaded datafusion-datasource-arrow v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded windows-strings v0.4.0 (registry `rsproxy-sparse`)
+  Downloaded tinytemplate v1.2.1 (registry `rsproxy-sparse`)
+  Downloaded tungstenite v0.28.0 (registry `rsproxy-sparse`)
+  Downloaded tracing v0.1.41 (registry `rsproxy-sparse`)
+  Downloaded tower-service v0.3.3 (registry `rsproxy-sparse`)
+  Downloaded sqlparser v0.62.0 (registry `rsproxy-sparse`)
+  Downloaded rayon-core v1.12.1 (registry `rsproxy-sparse`)
+  Downloaded derive_builder_macro v0.20.2 (registry `rsproxy-sparse`)
+  Downloaded html-escape v0.2.13 (registry `rsproxy-sparse`)
+  Downloaded typenum v1.18.0 (registry `rsproxy-sparse`)
+  Downloaded wasm-bindgen v0.2.100 (registry `rsproxy-sparse`)
+  Downloaded zerofrom v0.1.6 (registry `rsproxy-sparse`)
+  Downloaded unsafe-libyaml v0.2.11 (registry `rsproxy-sparse`)
+  Downloaded windows-sys v0.59.0 (registry `rsproxy-sparse`)
+  Downloaded serde_core v1.0.228 (registry `rsproxy-sparse`)
+  Downloaded winapi-x86_64-pc-windows-gnu v0.4.0 (registry `rsproxy-sparse`)
+  Downloaded enum-display-derive v0.1.1 (registry `rsproxy-sparse`)
+  Downloaded fixedbitset v0.5.7 (registry `rsproxy-sparse`)
+  Downloaded wit-bindgen-rt v0.39.0 (registry `rsproxy-sparse`)
+  Downloaded textwrap v0.16.2 (registry `rsproxy-sparse`)
+  Downloaded regex v1.12.3 (registry `rsproxy-sparse`)
+  Downloaded futures-task v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded redox_syscall v0.2.16 (registry `rsproxy-sparse`)
+  Downloaded windows-interface v0.59.1 (registry `rsproxy-sparse`)
+  Downloaded num v0.4.3 (registry `rsproxy-sparse`)
+  Downloaded socket2 v0.6.3 (registry `rsproxy-sparse`)
+  Downloaded termcolor v1.4.1 (registry `rsproxy-sparse`)
+  Downloaded tinystr v0.7.6 (registry `rsproxy-sparse`)
+  Downloaded getrandom v0.4.2 (registry `rsproxy-sparse`)
+  Downloaded hyper v1.6.0 (registry `rsproxy-sparse`)
+  Downloaded datafusion-macros v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded foldhash v0.1.5 (registry `rsproxy-sparse`)
+  Downloaded datafusion-doc v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded semver v1.0.26 (registry `rsproxy-sparse`)
+  Downloaded strum v0.24.1 (registry `rsproxy-sparse`)
+  Downloaded thiserror v2.0.12 (registry `rsproxy-sparse`)
+  Downloaded datafusion-catalog v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded wit-bindgen-rust v0.51.0 (registry `rsproxy-sparse`)
+  Downloaded procfs-core v0.17.0 (registry `rsproxy-sparse`)
+  Downloaded rmesg v1.0.21 (registry `rsproxy-sparse`)
+  Downloaded proc-macro2 v1.0.95 (registry `rsproxy-sparse`)
+  Downloaded shlex v2.0.1 (registry `rsproxy-sparse`)
+  Downloaded rustix v0.38.44 (registry `rsproxy-sparse`)
+  Downloaded datafusion-session v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded webpki-roots v1.0.8 (registry `rsproxy-sparse`)
+  Downloaded gimli v0.31.1 (registry `rsproxy-sparse`)
+  Downloaded pyo3-ffi v0.29.0 (registry `rsproxy-sparse`)
+  Downloaded objc v0.2.7 (registry `rsproxy-sparse`)
+  Downloaded strum v0.26.3 (registry `rsproxy-sparse`)
+  Downloaded datafusion-datasource-csv v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded generic-array v0.14.7 (registry `rsproxy-sparse`)
+  Downloaded futures-sink v0.3.31 (registry `rsproxy-sparse`)
+  Downloaded siphasher v1.0.1 (registry `rsproxy-sparse`)
+  Downloaded zstd-safe v7.2.4 (registry `rsproxy-sparse`)
+  Downloaded xxhash-rust v0.8.15 (registry `rsproxy-sparse`)
+  Downloaded subtle v2.6.1 (registry `rsproxy-sparse`)
+  Downloaded half v2.7.1 (registry `rsproxy-sparse`)
+  Downloaded wasmparser v0.244.0 (registry `rsproxy-sparse`)
+  Downloaded atoi v2.0.0 (registry `rsproxy-sparse`)
+  Downloaded simdutf8 v0.1.5 (registry `rsproxy-sparse`)
+  Downloaded tokio-util v0.7.18 (registry `rsproxy-sparse`)
+  Downloaded wit-component v0.244.0 (registry `rsproxy-sparse`)
+  Downloaded zerovec-derive v0.10.3 (registry `rsproxy-sparse`)
+  Downloaded datafusion-datasource-json v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded rand_xoshiro v0.6.0 (registry `rsproxy-sparse`)
+  Downloaded dtype_dispatch v0.1.1 (registry `rsproxy-sparse`)
+  Downloaded try-lock v0.2.5 (registry `rsproxy-sparse`)
+  Downloaded iana-time-zone-haiku v0.1.2 (registry `rsproxy-sparse`)
+  Downloaded strum_macros v0.26.4 (registry `rsproxy-sparse`)
+  Downloaded datafusion-functions-nested v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded utf8parse v0.2.2 (registry `rsproxy-sparse`)
+  Downloaded time-macros v0.2.22 (registry `rsproxy-sparse`)
+  Downloaded derive_builder v0.20.2 (registry `rsproxy-sparse`)
+  Downloaded deranged v0.4.0 (registry `rsproxy-sparse`)
+  Downloaded mime v0.3.17 (registry `rsproxy-sparse`)
+  Downloaded libloading v0.8.6 (registry `rsproxy-sparse`)
+  Downloaded colorchoice v1.0.3 (registry `rsproxy-sparse`)
+  Downloaded fnv v1.0.7 (registry `rsproxy-sparse`)
+  Downloaded cookie_store v0.22.0 (registry `rsproxy-sparse`)
+  Downloaded zerocopy v0.8.48 (registry `rsproxy-sparse`)
+  Downloaded crypto-common v0.1.6 (registry `rsproxy-sparse`)
+  Downloaded serde_derive_internals v0.29.1 (registry `rsproxy-sparse`)
+  Downloaded datafusion-physical-expr-adapter v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded stable_deref_trait v1.2.0 (registry `rsproxy-sparse`)
+  Downloaded vte v0.14.1 (registry `rsproxy-sparse`)
+  Downloaded datafusion-functions-table v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded serde_path_to_error v0.1.17 (registry `rsproxy-sparse`)
+  Downloaded arrow-buffer v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded darling v0.23.0 (registry `rsproxy-sparse`)
+  Downloaded signal-hook-mio v0.2.5 (registry `rsproxy-sparse`)
+  Downloaded powerfmt v0.2.0 (registry `rsproxy-sparse`)
+  Downloaded malloc_buf v0.0.6 (registry `rsproxy-sparse`)
+  Downloaded synstructure v0.13.1 (registry `rsproxy-sparse`)
+  Downloaded comfy-table v7.1.4 (registry `rsproxy-sparse`)
+  Downloaded vergen-lib v0.1.6 (registry `rsproxy-sparse`)
+  Downloaded serde_urlencoded v0.7.1 (registry `rsproxy-sparse`)
+  Downloaded syn v2.0.117 (registry `rsproxy-sparse`)
+  Downloaded zstd v0.13.3 (registry `rsproxy-sparse`)
+  Downloaded winapi-util v0.1.9 (registry `rsproxy-sparse`)
+  Downloaded equivalent v1.0.2 (registry `rsproxy-sparse`)
+  Downloaded digest v0.10.7 (registry `rsproxy-sparse`)
+  Downloaded web-sys v0.3.77 (registry `rsproxy-sparse`)
+  Downloaded serde_yaml v0.9.34+deprecated (registry `rsproxy-sparse`)
+  Downloaded datafusion-sql v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded hermit-abi v0.1.19 (registry `rsproxy-sparse`)
+  Downloaded wasm-bindgen-backend v0.2.100 (registry `rsproxy-sparse`)
+  Downloaded icu_provider v1.5.0 (registry `rsproxy-sparse`)
+  Downloaded crunchy v0.2.3 (registry `rsproxy-sparse`)
+  Downloaded crc32fast v1.4.2 (registry `rsproxy-sparse`)
+  Downloaded arrow-data v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded errno v0.2.8 (registry `rsproxy-sparse`)
+  Downloaded hex v0.4.3 (registry `rsproxy-sparse`)
+  Downloaded ciborium v0.2.2 (registry `rsproxy-sparse`)
+  Downloaded utf16_iter v1.0.5 (registry `rsproxy-sparse`)
+  Downloaded wasm-bindgen-macro-support v0.2.100 (registry `rsproxy-sparse`)
+  Downloaded foreign-types-macros v0.2.3 (registry `rsproxy-sparse`)
+  Downloaded portable-atomic v1.11.0 (registry `rsproxy-sparse`)
+  Downloaded wasm-bindgen-shared v0.2.100 (registry `rsproxy-sparse`)
+  Downloaded procfs v0.17.0 (registry `rsproxy-sparse`)
+  Downloaded lexical-util v1.0.6 (registry `rsproxy-sparse`)
+  Downloaded lock_api v0.4.12 (registry `rsproxy-sparse`)
+  Downloaded indexmap v2.14.0 (registry `rsproxy-sparse`)
+  Downloaded darling_core v0.20.11 (registry `rsproxy-sparse`)
+  Downloaded syn v1.0.109 (registry `rsproxy-sparse`)
+  Downloaded untrusted v0.9.0 (registry `rsproxy-sparse`)
+  Downloaded object_store v0.13.2 (registry `rsproxy-sparse`)
+  Downloaded lexical-write-float v1.0.5 (registry `rsproxy-sparse`)
+  Downloaded lexical-parse-integer v1.0.5 (registry `rsproxy-sparse`)
+  Downloaded ring v0.17.14 (registry `rsproxy-sparse`)
+  Downloaded ident_case v1.0.1 (registry `rsproxy-sparse`)
+  Downloaded clap v3.2.25 (registry `rsproxy-sparse`)
+  Downloaded parking_lot_core v0.9.10 (registry `rsproxy-sparse`)
+  Downloaded num-bigint v0.4.6 (registry `rsproxy-sparse`)
+  Downloaded ctor-proc-macro v0.0.5 (registry `rsproxy-sparse`)
+  Downloaded leb128fmt v0.1.0 (registry `rsproxy-sparse`)
+  Downloaded fd-lock v4.0.4 (registry `rsproxy-sparse`)
+  Downloaded windows_aarch64_gnullvm v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded pastey v0.2.3 (registry `rsproxy-sparse`)
+  Downloaded num-traits v0.2.19 (registry `rsproxy-sparse`)
+  Downloaded strsim v0.11.1 (registry `rsproxy-sparse`)
+  Downloaded serde_json v1.0.140 (registry `rsproxy-sparse`)
+  Downloaded datafusion-physical-expr v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded pin-project-lite v0.2.16 (registry `rsproxy-sparse`)
+  Downloaded pete v0.12.0 (registry `rsproxy-sparse`)
+  Downloaded autocfg v1.4.0 (registry `rsproxy-sparse`)
+  Downloaded arrow-schema v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded nix v0.26.4 (registry `rsproxy-sparse`)
+  Downloaded petgraph v0.8.3 (registry `rsproxy-sparse`)
+  Downloaded num-iter v0.1.45 (registry `rsproxy-sparse`)
+  Downloaded metal v0.31.0 (registry `rsproxy-sparse`)
+  Downloaded jobserver v0.1.34 (registry `rsproxy-sparse`)
+  Downloaded indexmap v1.9.3 (registry `rsproxy-sparse`)
+  Downloaded include_dir v0.7.4 (registry `rsproxy-sparse`)
+  Downloaded anyhow v1.0.98 (registry `rsproxy-sparse`)
+  Downloaded arrow-arith v58.3.0 (registry `rsproxy-sparse`)
+  Downloaded anstyle-wincon v3.0.7 (registry `rsproxy-sparse`)
+  Downloaded cpufeatures v0.3.0 (registry `rsproxy-sparse`)
+  Downloaded linux-raw-sys v0.4.15 (registry `rsproxy-sparse`)
+  Downloaded r-efi v5.2.0 (registry `rsproxy-sparse`)
+  Downloaded rustc-demangle v0.1.27 (registry `rsproxy-sparse`)
+  Downloaded windows-link v0.2.1 (registry `rsproxy-sparse`)
+  Downloaded percent-encoding v2.3.2 (registry `rsproxy-sparse`)
+  Downloaded zstd-sys v2.0.16+zstd.1.5.7 (registry `rsproxy-sparse`)
+  Downloaded parking_lot v0.12.3 (registry `rsproxy-sparse`)
+  Downloaded env_filter v0.1.3 (registry `rsproxy-sparse`)
+  Downloaded datafusion-datasource v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded wasip2 v1.0.3+wasi-0.2.9 (registry `rsproxy-sparse`)
+  Downloaded hashbrown v0.15.2 (registry `rsproxy-sparse`)
+  Downloaded regex-syntax v0.8.10 (registry `rsproxy-sparse`)
+  Downloaded windows-sys v0.61.2 (registry `rsproxy-sparse`)
+  Downloaded errno v0.3.11 (registry `rsproxy-sparse`)
+  Downloaded lexical-parse-float v1.0.5 (registry `rsproxy-sparse`)
+  Downloaded foreign-types v0.5.0 (registry `rsproxy-sparse`)
+  Downloaded yoke v0.7.5 (registry `rsproxy-sparse`)
+  Downloaded sqlparser_derive v0.5.0 (registry `rsproxy-sparse`)
+  Downloaded tokio-tungstenite v0.28.0 (registry `rsproxy-sparse`)
+  Downloaded pin-project v1.1.10 (registry `rsproxy-sparse`)
+  Downloaded static_assertions v1.1.0 (registry `rsproxy-sparse`)
+  Downloaded datafusion-functions-window v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded time v0.3.41 (registry `rsproxy-sparse`)
+  Downloaded displaydoc v0.2.5 (registry `rsproxy-sparse`)
+  Downloaded sha2 v0.10.9 (registry `rsproxy-sparse`)
+  Downloaded datafusion-functions v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded datafusion-common v54.0.0 (registry `rsproxy-sparse`)
+  Downloaded same-file v1.0.6 (registry `rsproxy-sparse`)
+  Downloaded windows-core v0.61.0 (registry `rsproxy-sparse`)
+  Downloaded time-core v0.1.4 (registry `rsproxy-sparse`)
+  Downloaded windows_x86_64_gnullvm v0.52.6 (registry `rsproxy-sparse`)
+  Downloaded hashbrown v0.17.1 (registry `rsproxy-sparse`)
+  Downloaded flatbuffers v25.2.10 (registry `rsproxy-sparse`)
+  Downloaded errno-dragonfly v0.1.2 (registry `rsproxy-sparse`)
+📦 Including license file "/root/probing_src_metax/LICENSE"
+🍹 Building a mixed python/rust project
+🔗 Found pyo3 bindings with abi3 support
+🐍 Not using a specific python interpreter
+📡 Using build options bindings from pyproject.toml
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Ignoring opentelemetry-api: markers 'extra == "otel"' don't match your environment
+Ignoring opentelemetry-sdk: markers 'extra == "otel"' don't match your environment
+Ignoring pytest: markers 'python_full_version >= "3.8" and extra == "test"' don't match your environment
+Ignoring pytest: markers 'python_full_version < "3.8" and extra == "test"' don't match your environment
+Ignoring pytest-cov: markers 'extra == "test"' don't match your environment
+Ignoring coverage: markers 'extra == "test"' don't match your environment
+Ignoring pyyaml: markers 'extra == "test"' don't match your environment
+Ignoring ipython: markers 'extra == "test"' don't match your environment
+Ignoring ipykernel: markers 'extra == "test"' don't match your environment
+Ignoring pytest: markers 'python_full_version >= "3.8" and extra == "dev"' don't match your environment
+Ignoring pytest: markers 'python_full_version < "3.8" and extra == "dev"' don't match your environment
+Ignoring pytest-cov: markers 'extra == "dev"' don't match your environment
+Ignoring coverage: markers 'extra == "dev"' don't match your environment
+Ignoring pyyaml: markers 'extra == "dev"' don't match your environment
+Ignoring ipython: markers 'extra == "dev"' don't match your environment
+Ignoring ipykernel: markers 'extra == "dev"' don't match your environment
+Ignoring ruff: markers 'extra == "dev"' don't match your environment
+Ignoring black: markers 'python_full_version >= "3.8" and extra == "dev"' don't match your environment
+Ignoring black: markers 'python_full_version < "3.8" and extra == "dev"' don't match your environment
+Ignoring maturin: markers 'extra == "dev"' don't match your environment
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+   Compiling proc-macro2 v1.0.95
+   Compiling unicode-ident v1.0.18
+   Compiling quote v1.0.45
+   Compiling autocfg v1.4.0
+   Compiling libc v0.2.186
+   Compiling cfg-if v1.0.0
+   Compiling serde_core v1.0.228
+   Compiling memchr v2.8.0
+   Compiling serde v1.0.228
+   Compiling libm v0.2.13
+   Compiling itoa v1.0.15
+   Compiling bytes v1.11.1
+   Compiling log v0.4.27
+   Compiling zerocopy v0.8.48
+   Compiling once_cell v1.21.3
+   Compiling version_check v0.9.5
+   Compiling ryu v1.0.20
+   Compiling pin-project-lite v0.2.16
+   Compiling thiserror v2.0.12
+   Compiling serde_json v1.0.140
+   Compiling iana-time-zone v0.1.63
+   Compiling futures-core v0.3.31
+   Compiling fnv v1.0.7
+   Compiling smallvec v1.15.0
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.9
+   Compiling futures-sink v0.3.31
+   Compiling pin-utils v0.1.0
+   Compiling foldhash v0.2.0
+   Compiling equivalent v1.0.2
+   Compiling allocator-api2 v0.2.21
+   Compiling futures-io v0.3.31
+   Compiling futures-task v0.3.31
+   Compiling siphasher v1.0.1
+   Compiling chrono-tz v0.10.4
+   Compiling semver v1.0.26
+   Compiling stable_deref_trait v1.2.0
+   Compiling zerocopy v0.7.35
+   Compiling unicode-width v0.2.0
+   Compiling scopeguard v1.2.0
+   Compiling parking_lot_core v0.9.10
+   Compiling static_assertions v1.1.0
+   Compiling icu_locid_transform_data v1.5.1
+   Compiling litemap v0.7.5
+   Compiling writeable v0.5.5
+   Compiling icu_properties_data v1.5.1
+   Compiling pkg-config v0.3.33
+   Compiling base64 v0.22.1
+   Compiling unicode-segmentation v1.12.0
+   Compiling icu_normalizer_data v1.5.1
+   Compiling percent-encoding v2.3.2
+   Compiling regex-syntax v0.8.10
+   Compiling rand_core v0.10.1
+   Compiling utf8_iter v1.0.4
+   Compiling either v1.15.0
+   Compiling zstd-safe v7.2.4
+   Compiling utf16_iter v1.0.5
+   Compiling getrandom v0.4.2
+   Compiling write16 v1.0.0
+   Compiling getrandom v0.3.2
+   Compiling twox-hash v2.1.2
+   Compiling simdutf8 v0.1.5
+   Compiling same-file v1.0.6
+   Compiling humantime v2.2.0
+   Compiling rustix v1.0.5
+   Compiling linux-raw-sys v0.9.4
+   Compiling crossbeam-utils v0.8.21
+   Compiling datafusion-doc v54.0.0
+   Compiling foldhash v0.1.5
+   Compiling fixedbitset v0.5.7
+   Compiling hex v0.4.3
+   Compiling hashbrown v0.14.5
+   Compiling fastrand v2.3.0
+   Compiling rustversion v1.0.20
+   Compiling ident_case v1.0.1
+   Compiling target-lexicon v0.13.5
+   Compiling strsim v0.11.1
+   Compiling httparse v1.10.1
+   Compiling typenum v1.18.0
+   Compiling anyhow v1.0.98
+   Compiling glob v0.3.2
+   Compiling heck v0.5.0
+   Compiling rand_core v0.6.4
+   Compiling zeroize v1.8.2
+   Compiling untrusted v0.9.0
+   Compiling better_io v0.1.0
+   Compiling dtype_dispatch v0.1.1
+   Compiling cpufeatures v0.2.17
+   Compiling rustls v0.23.34
+   Compiling rustix v0.38.44
+   Compiling xxhash-rust v0.8.15
+   Compiling camino v1.1.10
+   Compiling jiff v0.2.10
+   Compiling tracing-core v0.1.33
+   Compiling env_filter v0.1.3
+   Compiling parking_lot_core v0.8.6
+   Compiling subtle v2.6.1
+   Compiling instant v0.1.13
+   Compiling ahash v0.8.11
+   Compiling lexical-util v1.0.6
+   Compiling generic-array v0.14.7
+   Compiling linux-raw-sys v0.4.15
+   Compiling num-traits v0.2.19
+   Compiling slab v0.4.9
+   Compiling lock_api v0.4.12
+   Compiling rand_xoshiro v0.6.0
+   Compiling phf_shared v0.12.1
+   Compiling aho-corasick v1.1.3
+   Compiling csv-core v0.1.12
+   Compiling walkdir v2.5.0
+   Compiling rustls-pki-types v1.13.0
+   Compiling bigdecimal v0.4.10
+   Compiling form_urlencoded v1.2.2
+   Compiling comfy-table v7.1.4
+   Compiling lz4_flex v0.13.0
+   Compiling hashbrown v0.15.2
+   Compiling tower-service v0.3.3
+   Compiling bitflags v1.3.2
+   Compiling syn v1.0.109
+   Compiling signal-hook v0.3.18
+   Compiling powerfmt v0.2.0
+   Compiling utf-8 v0.7.6
+   Compiling data-encoding v2.9.0
+   Compiling memoffset v0.7.1
+   Compiling byteorder v1.5.0
+   Compiling pulldown-cmark v0.13.0
+   Compiling http v1.3.1
+   Compiling try-lock v0.2.5
+   Compiling utf8parse v0.2.2
+   Compiling unsafe-libyaml v0.2.11
+   Compiling num-conv v0.1.0
+   Compiling num_threads v0.1.7
+   Compiling time-core v0.1.4
+   Compiling memoffset v0.9.1
+   Compiling futures-channel v0.3.31
+   Compiling itertools v0.14.0
+   Compiling indexmap v1.9.3
+   Compiling memoffset v0.8.0
+   Compiling crc32fast v1.4.2
+   Compiling unicase v2.8.1
+   Compiling thiserror v1.0.69
+   Compiling is_terminal_polyfill v1.70.1
+   Compiling anstyle-query v1.1.2
+   Compiling bitflags v2.9.0
+   Compiling utf8-zero v0.8.1
+   Compiling cfg_aliases v0.2.1
+   Compiling colorchoice v1.0.3
+   Compiling hashbrown v0.17.1
+   Compiling phf v0.12.1
+   Compiling procfs v0.17.0
+   Compiling httpdate v1.0.3
+   Compiling anstyle v1.0.10
+   Compiling vte v0.14.1
+   Compiling hashbrown v0.12.3
+   Compiling object v0.36.7
+   Compiling bytecount v0.6.8
+   Compiling cpp_demangle v0.4.4
+   Compiling clap_lex v0.7.4
+   Compiling ref-cast v1.0.25
+   Compiling lexical-parse-integer v1.0.5
+   Compiling lexical-write-integer v1.0.5
+   Compiling deranged v0.4.0
+   Compiling fxhash v0.2.1
+   Compiling want v0.3.1
+   Compiling anstyle-parse v0.2.6
+   Compiling webpki-roots v1.0.8
+   Compiling os_str_bytes v6.6.1
+   Compiling itertools v0.13.0
+   Compiling textwrap v0.16.2
+   Compiling strum v0.26.3
+   Compiling adler2 v2.0.0
+   Compiling strsim v0.10.0
+   Compiling gimli v0.31.1
+   Compiling cpp_demangle v0.5.1
+   Compiling nu-ansi-term v0.50.1
+   Compiling sync_wrapper v1.0.2
+   Compiling termcolor v1.4.1
+   Compiling tower-layer v0.3.3
+   Compiling cpufeatures v0.3.0
+   Compiling lazy_static v1.5.0
+   Compiling heck v0.4.1
+   Compiling dtor-proc-macro v0.0.5
+   Compiling nix v0.31.3
+   Compiling papergrid v0.17.0
+   Compiling libloading v0.8.6
+   Compiling utf8-width v0.1.7
+   Compiling rustc-demangle v0.1.27
+   Compiling ctor-proc-macro v0.0.5
+   Compiling mime v0.3.17
+   Compiling dyn-clone v1.0.20
+   Compiling rmcp v1.8.0
+   Compiling strum v0.24.1
+   Compiling matchit v0.8.4
+   Compiling pastey v0.2.3
+   Compiling base64 v0.21.7
+   Compiling lexical-parse-float v1.0.5
+   Compiling strip-ansi-escapes v0.2.1
+   Compiling lexical-write-float v1.0.5
+   Compiling http-body v1.0.1
+   Compiling anstream v0.6.18
+   Compiling pyo3-build-config v0.29.0
+   Compiling miniz_oxide v0.8.8
+   Compiling chacha20 v0.10.1
+   Compiling ureq-proto v0.6.0
+   Compiling clap_lex v0.2.4
+   Compiling html-escape v0.2.13
+   Compiling indexmap v2.14.0
+   Compiling regex-automata v0.4.14
+   Compiling http-body-util v0.1.3
+   Compiling crossbeam-epoch v0.9.18
+   Compiling dtor v0.0.6
+   Compiling syn v2.0.117
+   Compiling clap_builder v4.5.38
+   Compiling include_dir_macros v0.7.4
+   Compiling vergen-lib v0.1.6
+   Compiling vergen v9.0.6
+   Compiling ctor v0.4.2
+   Compiling axum-core v0.5.2
+   Compiling lexical-core v1.0.5
+   Compiling jobserver v0.1.34
+   Compiling time v0.3.41
+   Compiling include_dir v0.7.4
+   Compiling pyo3-ffi v0.29.0
+   Compiling pyo3 v0.29.0
+   Compiling probing-python v0.2.5 (/root/probing_src_metax/probing/extensions/python)
+   Compiling probing v0.2.5 (/root/probing_src_metax)
+   Compiling petgraph v0.8.3
+   Compiling cc v1.2.64
+   Compiling tabled v0.20.0
+   Compiling mio v1.2.0
+   Compiling getrandom v0.2.16
+   Compiling socket2 v0.6.3
+   Compiling memmap2 v0.9.5
+   Compiling signal-hook-registry v1.4.5
+   Compiling fs2 v0.4.3
+   Compiling nix v0.26.4
+   Compiling atty v0.2.14
+   Compiling errno v0.2.8
+   Compiling nonblock v0.1.0
+   Compiling num-integer v0.1.46
+   Compiling num-complex v0.4.6
+   Compiling atoi v2.0.0
+   Compiling crypto-common v0.1.6
+   Compiling block-buffer v0.10.4
+   Compiling clap v3.2.25
+   Compiling rand v0.10.1
+   Compiling rand_core v0.9.3
+   Compiling digest v0.10.7
+   Compiling parking_lot v0.12.3
+   Compiling dashmap v6.1.0
+   Compiling num-bigint v0.4.6
+   Compiling num-iter v0.1.45
+   Compiling parking_lot v0.11.2
+   Compiling sha1 v0.10.6
+   Compiling sha2 v0.10.9
+   Compiling env_logger v0.11.8
+   Compiling signal-hook-mio v0.2.5
+   Compiling sled v0.34.7
+   Compiling uuid v1.23.1
+   Compiling addr2line v0.24.2
+   Compiling zstd-sys v2.0.16+zstd.1.5.7
+   Compiling ring v0.17.14
+   Compiling regex v1.12.3
+   Compiling num-derive v0.3.3
+   Compiling strum_macros v0.24.3
+   Compiling enum-display-derive v0.1.1
+   Compiling num-rational v0.4.2
+   Compiling num v0.4.3
+   Compiling synstructure v0.13.1
+   Compiling darling_core v0.20.11
+   Compiling pyo3-macros-backend v0.29.0
+   Compiling darling_core v0.23.0
+   Compiling serde_derive_internals v0.29.1
+   Compiling backtrace v0.3.74
+   Compiling serde_derive v1.0.228
+   Compiling zerocopy-derive v0.8.48
+   Compiling thiserror-impl v2.0.12
+   Compiling futures-macro v0.3.31
+   Compiling tokio-macros v2.7.0
+   Compiling zerofrom-derive v0.1.6
+   Compiling yoke-derive v0.7.5
+   Compiling zerovec-derive v0.10.3
+   Compiling displaydoc v0.2.5
+   Compiling icu_provider_macros v1.5.0
+   Compiling tracing-attributes v0.1.28
+   Compiling async-trait v0.1.89
+   Compiling sqlparser_derive v0.5.0
+   Compiling pin-project-internal v1.1.10
+   Compiling datafusion-macros v54.0.0
+   Compiling probing-macros v0.2.5 (/root/probing_src_metax/probing/macros)
+   Compiling thiserror-impl v1.0.69
+   Compiling ref-cast-impl v1.0.25
+   Compiling strum_macros v0.26.4
+   Compiling clap_derive v4.5.32
+   Compiling axum-macros v0.5.0
+   Compiling schemars_derive v1.2.1
+   Compiling rustls-webpki v0.103.8
+   Compiling tokio v1.52.3
+   Compiling sqlparser v0.62.0
+   Compiling futures-util v0.3.31
+   Compiling zerofrom v0.1.6
+   Compiling pin-project v1.1.10
+   Compiling yoke v0.7.5
+   Compiling tracing v0.1.41
+   Compiling pete v0.12.0
+   Compiling darling_macro v0.20.11
+   Compiling darling_macro v0.23.0
+   Compiling zerovec v0.10.4
+   Compiling clap v4.5.38
+   Compiling darling v0.20.11
+   Compiling derive_builder_core v0.20.2
+   Compiling darling v0.23.0
+   Compiling tinystr v0.7.6
+   Compiling icu_collections v1.5.0
+   Compiling pyo3-macros v0.29.0
+   Compiling icu_locid v1.5.0
+   Compiling derive_builder_macro v0.20.2
+   Compiling icu_provider v1.5.0
+   Compiling chrono v0.4.44
+   Compiling csv v1.3.1
+   Compiling serde_yaml v0.9.34+deprecated
+   Compiling bincode v1.3.3
+   Compiling serde_path_to_error v0.1.17
+   Compiling serde_urlencoded v0.7.1
+   Compiling cargo-platform v0.1.9
+   Compiling procfs-core v0.17.0
+   Compiling rustc_version v0.4.1
+   Compiling icu_locid_transform v1.5.0
+   Compiling flatbuffers v25.2.10
+   Compiling futures-executor v0.3.31
+   Compiling sse-stream v0.2.3
+   Compiling derive_builder v0.20.2
+   Compiling futures v0.3.31
+   Compiling cargo_metadata v0.19.2
+   Compiling rmcp-macros v1.8.0
+   Compiling icu_properties v1.5.1
+   Compiling arrow-schema v58.3.0
+   Compiling schemars v1.2.1
+   Compiling zstd v0.13.3
+   Compiling ureq v3.3.0
+   Compiling datafusion-common-runtime v54.0.0
+   Compiling tokio-util v0.7.18
+   Compiling hyper v1.6.0
+   Compiling probing-store v0.2.5 (/root/probing_src_metax/probing/crates/store)
+   Compiling rmesg v1.0.21
+   Compiling tower v0.5.2
+   Compiling tempfile v3.19.1
+   Compiling fd-lock v4.0.4
+   Compiling probing-cli v0.2.5 (/root/probing_src_metax/probing/cli)
+   Compiling tokio-stream v0.1.18
+   Compiling half v2.7.1
+   Compiling ppv-lite86 v0.2.21
+   Compiling icu_normalizer v1.5.0
+   Compiling hyper-util v0.1.11
+   Compiling arrow-buffer v58.3.0
+   Compiling pco v0.4.2
+   Compiling rand_chacha v0.9.0
+   Compiling rand v0.9.1
+   Compiling idna_adapter v1.2.0
+   Compiling idna v1.1.0
+   Compiling crossterm v0.28.1
+   Compiling arrow-data v58.3.0
+   Compiling url v2.5.8
+   Compiling tungstenite v0.28.0
+   Compiling tungstenite v0.26.2
+   Compiling probing-memtable v0.2.5 (/root/probing_src_metax/probing/memtable)
+   Compiling probing-proto v0.2.5 (/root/probing_src_metax/probing/proto)
+   Compiling object_store v0.13.2
+   Compiling tokio-tungstenite v0.28.0
+   Compiling tokio-tungstenite v0.26.2
+   Compiling reedline v0.43.0
+   Compiling axum v0.8.3
+   Compiling probing-nccl-profiler v0.2.5 (/root/probing_src_metax/probing/extensions/nccl-profiler)
+   Compiling probing-hccl-shim v0.2.5 (/root/probing_src_metax/probing/extensions/hccl-shim)
+   Compiling arrow-array v58.3.0
+   Compiling arrow-select v58.3.0
+   Compiling arrow-arith v58.3.0
+   Compiling arrow-row v58.3.0
+   Compiling arrow-ord v58.3.0
+   Compiling arrow-string v58.3.0
+   Compiling arrow-ipc v58.3.0
+   Compiling arrow-cast v58.3.0
+   Compiling arrow-csv v58.3.0
+   Compiling arrow-json v58.3.0
+   Compiling arrow v58.3.0
+   Compiling datafusion-common v54.0.0
+   Compiling datafusion-expr-common v54.0.0
+   Compiling datafusion-physical-expr-common v54.0.0
+   Compiling datafusion-functions-aggregate-common v54.0.0
+   Compiling datafusion-functions-window-common v54.0.0
+   Compiling datafusion-expr v54.0.0
+   Compiling datafusion-physical-expr v54.0.0
+   Compiling datafusion-execution v54.0.0
+   Compiling datafusion-functions v54.0.0
+   Compiling datafusion-functions-aggregate v54.0.0
+   Compiling datafusion-optimizer v54.0.0
+   Compiling datafusion-functions-window v54.0.0
+   Compiling datafusion-physical-plan v54.0.0
+   Compiling datafusion-physical-expr-adapter v54.0.0
+   Compiling datafusion-functions-nested v54.0.0
+   Compiling datafusion-sql v54.0.0
+   Compiling datafusion-session v54.0.0
+   Compiling datafusion-datasource v54.0.0
+   Compiling datafusion-catalog v54.0.0
+   Compiling datafusion-pruning v54.0.0
+   Compiling datafusion-datasource-arrow v54.0.0
+   Compiling datafusion-datasource-json v54.0.0
+   Compiling datafusion-datasource-csv v54.0.0
+   Compiling datafusion-physical-optimizer v54.0.0
+   Compiling datafusion-catalog-listing v54.0.0
+   Compiling datafusion-functions-table v54.0.0
+   Compiling datafusion v54.0.0
+   Compiling probing-core v0.2.5 (/root/probing_src_metax/probing/core)
+   Compiling probing-gpu v0.2.5 (/root/probing_src_metax/probing/extensions/gpu)
+   Compiling probing-cc v0.2.5 (/root/probing_src_metax/probing/extensions/cc)
+   Compiling probing-server v0.2.5 (/root/probing_src_metax/probing/server)
+    Finished `release` profile [optimized] target(s) in 3m 17s
+⚠️ Warning: Failed to set rpath for /root/probing_src_metax/target/release/libprobing.so: Failed to execute 'patchelf', did you install it? Hint: Try `pip install maturin[patchelf]` (or just `pip install patchelf`)
+📦 Built wheel for abi3 Python ≥ 3.8 to /tmp/.tmpqsFCU6/probing-0.2.5-cp38-abi3-linux_x86_64.whl
+⚠️ Warning: pip raised a warning running ["-m", "pip", "--disable-pip-version-check", "install", "--no-deps", "--force-reinstall", "/tmp/.tmpqsFCU6/probing-0.2.5-cp38-abi3-linux_x86_64.whl"]:
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+✏️ Setting installed package as editable
+🛠 Installed probing-0.2.5

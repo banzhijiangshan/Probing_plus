@@ -1,0 +1,73 @@
+sending ctrl commands via unix socket...
+[C/C++] 0x7f2ef61ae7a8, file: :0
+	_RINvNtCsgwUMlHOZE4Y_9backtrace9backtrace20trace_unsynchronizedNCNvMNtNtCs1bCYP5ecCFw_14probing_python8features12stack_tracerNtB13_12SignalTracer17get_native_stacks0EB17_
+
+[C/C++] 0x7f2ef61ae7d2, file: :0
+	_RINvNtCsgwUMlHOZE4Y_9backtrace9backtrace5traceNCNvMNtNtCs1bCYP5ecCFw_14probing_python8features12stack_tracerNtBN_12SignalTracer17get_native_stacks0EBR_
+
+[C/C++] 0x7f2ef617f91a, file: :0
+	_RNvNtNtCs1bCYP5ecCFw_14probing_python8features12stack_tracer24backtrace_signal_handler
+
+[C/C++] 0x7f2ef6346781, file: :0
+	_RNvCscmqRhJArDPt_20signal_hook_registry7handler
+
+[C/C++] 0x7f2ef6bf67f8, file: :0
+	clock_nanosleep
+
+[C/C++] 0x5639a4d2c128, file: /usr/local/src/conda/python-3.12.11/Modules/timemodule.c:2239
+	pysleep
+
+[C/C++] 0x5639a4d2c128, file: /usr/local/src/conda/python-3.12.11/Modules/timemodule.c:425
+	time_sleep
+
+[Python] file: /root/probing_test_metax/scripts/metax_train.py:108 func: main
+	locals:
+
+[C/C++] 0x7f2ef6180ba2, file: :0
+	_RNvNtNtCs1bCYP5ecCFw_14probing_python8features9vm_tracer15rust_eval_frame
+
+[C/C++] 0x5639a4c0bdde, file: /usr/local/src/conda/python-3.12.11/Include/internal/pycore_call.h:92
+	_PyObject_VectorcallTstate
+
+[C/C++] 0x5639a4c0bdde, file: /usr/local/src/conda/python-3.12.11/Objects/call.c:325
+	PyObject_Vectorcall
+
+[Python] file: /root/probing_test_metax/scripts/metax_train.py:1 func: <module>
+	locals:
+
+[C/C++] 0x7f2ef6180ba2, file: :0
+	_RNvNtNtCs1bCYP5ecCFw_14probing_python8features9vm_tracer15rust_eval_frame
+
+[C/C++] 0x5639a4ce48ca, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:1757
+	run_eval_code_obj
+
+[C/C++] 0x5639a4cdf585, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:1778
+	run_mod
+
+[C/C++] 0x5639a4cdc620, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:1674
+	pyrun_file
+
+[C/C++] 0x5639a4cdc2be, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:459
+	_PyRun_SimpleFileObject
+
+[C/C++] 0x5639a4cdbfe4, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:78
+	_PyRun_AnyFileObject
+
+[C/C++] 0x5639a4cd8eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:361
+	pymain_run_file_obj
+
+[C/C++] 0x5639a4cd8eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:380
+	pymain_run_file
+
+[C/C++] 0x5639a4cd8eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:634
+	pymain_run_python
+
+[C/C++] 0x5639a4cd8eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:714
+	Py_RunMain
+
+[C/C++] 0x5639a4c94247, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:768
+	Py_BytesMain
+
+[C/C++] 0x7f2ef6b3ae40, file: :0
+	__libc_start_main
+

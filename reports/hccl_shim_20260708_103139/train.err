@@ -1,0 +1,176 @@
+[2026-07-08T02:31:39Z INFO  probing] Initializing probing module for process 59166 ...
+[2026-07-08T02:31:39Z INFO  probing_cc::extensions::cpu::collector] CPU sampling started (interval=1000ms)
+[2026-07-08T02:31:39Z INFO  probing_server::server] probing engine initialized
+[2026-07-08T02:31:39Z INFO  probing_python::features::crash::signal] probing: crash backtrace handler installed
+[2026-07-08T02:31:39Z INFO  probing_server::server] Starting local server at @probing-59166
+[2026-07-08T02:31:42Z INFO  probing-hccl-shim] forwarding to /usr/local/Ascend/cann-8.5.0/aarch64-linux/lib64/libprofapi.so
+[2026-07-08T02:31:43Z INFO  probing] Initializing probing module for process 59240 ...
+[2026-07-08T02:31:43Z INFO  probing_cc::extensions::cpu::collector] CPU sampling started (interval=1000ms)
+[2026-07-08T02:31:43Z INFO  probing_server::server] probing engine initialized
+[2026-07-08T02:31:43Z INFO  probing_python::features::crash::signal] probing: crash backtrace handler installed
+[2026-07-08T02:31:43Z INFO  probing_server::server] Starting local server at @probing-59240
+Activating probing in 'nested' mode (all child processes)
+W0708 10:31:45.730000 59166 site-packages/torch/distributed/run.py:766] 
+W0708 10:31:45.730000 59166 site-packages/torch/distributed/run.py:766] *****************************************
+W0708 10:31:45.730000 59166 site-packages/torch/distributed/run.py:766] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0708 10:31:45.730000 59166 site-packages/torch/distributed/run.py:766] *****************************************
+[2026-07-08T02:31:45Z INFO  probing] Initializing probing module for process 59312 ...
+[2026-07-08T02:31:45Z INFO  probing] Initializing probing module for process 59313 ...
+[2026-07-08T02:31:45Z INFO  probing_cc::extensions::cpu::collector] CPU sampling started (interval=1000ms)
+[2026-07-08T02:31:45Z INFO  probing_cc::extensions::cpu::collector] CPU sampling started (interval=1000ms)
+[2026-07-08T02:31:45Z INFO  probing_server::server] probing engine initialized
+[2026-07-08T02:31:45Z INFO  probing_server::server] probing engine initialized
+[2026-07-08T02:31:45Z INFO  probing_python::features::crash::signal] probing: crash backtrace handler installed
+[2026-07-08T02:31:45Z INFO  probing_python::features::crash::signal] probing: crash backtrace handler installed
+[2026-07-08T02:31:45Z INFO  probing_server::server] Starting probe server at 0.0.0.0:0
+[2026-07-08T02:31:45Z INFO  probing_server::server] Starting local server at @probing-59312
+[2026-07-08T02:31:45Z INFO  probing_server::server] Starting probe server at 0.0.0.0:0
+[2026-07-08T02:31:45Z INFO  probing_server::server] Starting local server at @probing-59313
+[2026-07-08T02:31:45Z INFO  probing_server::server] probing server is available on: 0.0.0.0:34399
+[2026-07-08T02:31:45Z INFO  probing_server::server] probing server is available on: 0.0.0.0:33505
+Activating probing in 'nested' mode (all child processes)
+Activating probing in 'nested' mode (all child processes)
+[2026-07-08T02:31:45Z INFO  probing_server::torchrun_cluster] probing torchrun: hierarchical report worker started (base_interval=10s, max=18s, backoff=on)
+[2026-07-08T02:31:45Z INFO  probing_server::torchrun_cluster] probing torchrun: published master at 127.0.0.1:34399 (key=probing/torchrun/none/master)
+[2026-07-08T02:31:45Z INFO  probing_server::torchrun_cluster] probing torchrun: published local0 at 127.0.0.1:34399 (key=probing/torchrun/none/node/0/local0)
+[2026-07-08T02:31:45Z INFO  probing_server::torchrun_cluster] probing torchrun: hierarchical report worker started (base_interval=10s, max=18s, backoff=on)
+[2026-07-08T02:31:46Z INFO  probing_server::torchrun_cluster] probing torchrun: rank 1 discovered master 127.0.0.1:34399
+[2026-07-08T02:31:49Z INFO  probing-hccl-shim] forwarding to /usr/local/Ascend/cann-8.5.0/aarch64-linux/lib64/libprofapi.so
+[2026-07-08T02:31:49Z INFO  probing-hccl-shim] forwarding to /usr/local/Ascend/cann-8.5.0/aarch64-linux/lib64/libprofapi.so
+[2026-07-08T02:31:49Z INFO  probing] Initializing probing module for process 59405 ...
+[2026-07-08T02:31:49Z INFO  probing_cc::extensions::cpu::collector] CPU sampling started (interval=1000ms)
+[2026-07-08T02:31:49Z INFO  probing_server::server] probing engine initialized
+[2026-07-08T02:31:49Z INFO  probing_python::features::crash::signal] probing: crash backtrace handler installed
+[2026-07-08T02:31:49Z INFO  probing_server::server] Starting local server at @probing-59405
+[2026-07-08T02:31:49Z INFO  probing_server::server] Starting probe server at 0.0.0.0:0
+[2026-07-08T02:31:49Z INFO  probing_server::server] probing server is available on: 0.0.0.0:42955
+[2026-07-08T02:31:49Z INFO  probing] Initializing probing module for process 59407 ...
+Activating probing in 'nested' mode (all child processes)
+[2026-07-08T02:31:49Z INFO  probing_cc::extensions::cpu::collector] CPU sampling started (interval=1000ms)
+[2026-07-08T02:31:49Z INFO  probing_server::server] probing engine initialized
+[2026-07-08T02:31:49Z INFO  probing_python::features::crash::signal] probing: crash backtrace handler installed
+[2026-07-08T02:31:49Z INFO  probing_server::server] Starting probe server at 0.0.0.0:0
+[2026-07-08T02:31:49Z INFO  probing_server::server] Starting local server at @probing-59407
+[2026-07-08T02:31:49Z INFO  probing_server::server] probing server is available on: 0.0.0.0:40027
+[2026-07-08T02:31:49Z INFO  probing_server::torchrun_cluster] probing torchrun: published master at 127.0.0.1:42955 (key=probing/torchrun/none/master)
+[2026-07-08T02:31:49Z INFO  probing_server::torchrun_cluster] probing torchrun: published local0 at 127.0.0.1:42955 (key=probing/torchrun/none/node/0/local0)
+[2026-07-08T02:31:49Z INFO  probing_server::torchrun_cluster] probing torchrun: hierarchical report worker started (base_interval=10s, max=18s, backoff=on)
+Activating probing in 'nested' mode (all child processes)
+[2026-07-08T02:31:49Z INFO  probing_server::torchrun_cluster] probing torchrun: hierarchical report worker started (base_interval=10s, max=18s, backoff=on)
+[2026-07-08T02:31:50Z INFO  probing_server::torchrun_cluster] probing torchrun: rank 1 discovered master 127.0.0.1:42955
+[rank0]:[W708 10:31:52.265016377 compiler_depend.ts:338] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
+[rank1]:[W708 10:31:52.274827772 compiler_depend.ts:338] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
+/root/miniconda3/envs/llm_test/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/root/miniconda3/envs/llm_test/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[2026-07-08T02:31:58Z ERROR probing_server::engine] Error executing SELECT query 'SELECT * FROM hccl.tasks LIMIT 30': Error during planning: table 'probe.hccl.tasks' not found
+[2026-07-08T02:31:59Z ERROR probing_server::engine] Error executing SELECT query 'SELECT task_name, local_rank, remote_rank, rank_size, data_size, task_id, stream_id, link_type, transport_type, rdma_type, duration_est_us FROM hccl.tasks LIMIT 30': Error during planning: table 'probe.hccl.tasks' not found
+[2026-07-08T02:32:01Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 25)
+[2026-07-08T02:32:04Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 50)
+[2026-07-08T02:32:05Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 25)
+[2026-07-08T02:32:07Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 75)
+[2026-07-08T02:32:07Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 25)
+[2026-07-08T02:32:07Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 25)
+[2026-07-08T02:32:08Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 50)
+[2026-07-08T02:32:09Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 100)
+[2026-07-08T02:32:10Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 50)
+[2026-07-08T02:32:10Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 50)
+[2026-07-08T02:32:11Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 75)
+[2026-07-08T02:32:11Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 25)
+[2026-07-08T02:32:11Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 25)
+[2026-07-08T02:32:12Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 125)
+[2026-07-08T02:32:13Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 100)
+[2026-07-08T02:32:13Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 75)
+[2026-07-08T02:32:13Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 75)
+[2026-07-08T02:32:14Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 50)
+[2026-07-08T02:32:14Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 50)
+[2026-07-08T02:32:15Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 150)
+[2026-07-08T02:32:15Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 100)
+[2026-07-08T02:32:15Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 100)
+[2026-07-08T02:32:16Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 125)
+[2026-07-08T02:32:17Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 75)
+[2026-07-08T02:32:17Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 75)
+[2026-07-08T02:32:18Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 175)
+[2026-07-08T02:32:18Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 125)
+[2026-07-08T02:32:18Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 125)
+[2026-07-08T02:32:19Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 150)
+[2026-07-08T02:32:19Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 100)
+[2026-07-08T02:32:19Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 100)
+[2026-07-08T02:32:21Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 200)
+[2026-07-08T02:32:21Z WARN  probing_memtable::raw] memtable ring overwrite: lost 43 rows (total overwritten 43)
+[2026-07-08T02:32:21Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 150)
+[2026-07-08T02:32:21Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 150)
+[2026-07-08T02:32:22Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 175)
+[2026-07-08T02:32:22Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 125)
+[2026-07-08T02:32:22Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 125)
+[2026-07-08T02:32:23Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 225)
+[2026-07-08T02:32:24Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 175)
+[2026-07-08T02:32:24Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 175)
+[2026-07-08T02:32:25Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 200)
+[2026-07-08T02:32:25Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 42)
+[2026-07-08T02:32:25Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 150)
+[2026-07-08T02:32:25Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 150)
+[2026-07-08T02:32:26Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 250)
+[2026-07-08T02:32:27Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 225)
+[2026-07-08T02:32:27Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 85)
+[2026-07-08T02:32:27Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 200)
+[2026-07-08T02:32:27Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 200)
+[2026-07-08T02:32:27Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 42)
+[2026-07-08T02:32:27Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 42)
+[2026-07-08T02:32:28Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 175)
+[2026-07-08T02:32:28Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 175)
+[2026-07-08T02:32:29Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 275)
+[2026-07-08T02:32:29Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 225)
+[2026-07-08T02:32:29Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 225)
+[2026-07-08T02:32:30Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 250)
+[2026-07-08T02:32:30Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 84)
+[2026-07-08T02:32:30Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 42)
+[2026-07-08T02:32:31Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 200)
+[2026-07-08T02:32:31Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 200)
+[2026-07-08T02:32:31Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 42)
+[2026-07-08T02:32:32Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 300)
+[2026-07-08T02:32:32Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 127)
+[2026-07-08T02:32:32Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 250)
+[2026-07-08T02:32:32Z WARN  probing_memtable::raw] memtable ring overwrite: lost 41 rows (total overwritten 83)
+[2026-07-08T02:32:32Z WARN  probing_memtable::raw] memtable ring overwrite: lost 41 rows (total overwritten 83)
+[2026-07-08T02:32:32Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 250)
+[2026-07-08T02:32:33Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 275)
+[2026-07-08T02:32:33Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 225)
+[2026-07-08T02:32:33Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 225)
+[2026-07-08T02:32:34Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 325)
+[2026-07-08T02:32:35Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 126)
+[2026-07-08T02:32:35Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 275)
+[2026-07-08T02:32:35Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 275)
+[2026-07-08T02:32:36Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 300)
+[2026-07-08T02:32:36Z WARN  probing_memtable::raw] memtable ring overwrite: lost 41 rows (total overwritten 83)
+[2026-07-08T02:32:36Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 250)
+[2026-07-08T02:32:36Z WARN  probing_memtable::raw] memtable ring overwrite: lost 41 rows (total overwritten 83)
+[2026-07-08T02:32:36Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 250)
+[2026-07-08T02:32:37Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 350)
+[2026-07-08T02:32:37Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 169)
+[2026-07-08T02:32:37Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 125)
+[2026-07-08T02:32:38Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 325)
+[2026-07-08T02:32:38Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 300)
+[2026-07-08T02:32:38Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 125)
+[2026-07-08T02:32:38Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 300)
+[2026-07-08T02:32:39Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 275)
+[2026-07-08T02:32:39Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 275)
+[2026-07-08T02:32:40Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 375)
+[2026-07-08T02:32:40Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 325)
+[2026-07-08T02:32:40Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 325)
+[2026-07-08T02:32:41Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 168)
+[2026-07-08T02:32:41Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 350)
+[2026-07-08T02:32:41Z WARN  probing_memtable::raw] memtable ring overwrite: lost 41 rows (total overwritten 124)
+[2026-07-08T02:32:41Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 125)
+[2026-07-08T02:32:42Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 300)
+[2026-07-08T02:32:42Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 300)
+[2026-07-08T02:32:42Z WARN  probing_memtable::raw] memtable ring overwrite: lost 41 rows (total overwritten 166)
+[2026-07-08T02:32:43Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 400)
+[2026-07-08T02:32:43Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 211)
+[2026-07-08T02:32:43Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 350)
+[2026-07-08T02:32:43Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 167)
+[2026-07-08T02:32:43Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 350)
+[2026-07-08T02:32:44Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 375)
+[2026-07-08T02:32:46Z WARN  probing_memtable::raw] memtable ring overwrite: lost 42 rows (total overwritten 210)
+[2026-07-08T02:32:46Z WARN  probing_memtable::raw] memtable ring overwrite: lost 25 rows (total overwritten 425)

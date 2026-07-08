@@ -1,0 +1,11 @@
+METAX_TRAIN preset=tiny pid=41669 device=cuda:0 cuda=True count=2 name=MetaX C550-PL backend=nccl probing=True
+params=664,960
+step=0 loss=5.7423 ppl=311.79 alloc_mb=138.1
+step=1 loss=5.7095 ppl=301.72 alloc_mb=138.1
+step=2 loss=5.6329 ppl=279.47 alloc_mb=138.1
+step=3 loss=5.6496 ppl=284.18 alloc_mb=138.1
+step=4 loss=5.5917 ppl=268.19 alloc_mb=138.1
+step=5 loss=5.5533 ppl=258.09 alloc_mb=138.1
+step=6 loss=5.4405 ppl=230.57 alloc_mb=138.1
+step=7 loss=5.4909 ppl=242.48 alloc_mb=138.1
+METAX_DONE pid=41669 preset=tiny ddp=True

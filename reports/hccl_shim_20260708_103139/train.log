@@ -1,0 +1,13 @@
+rank0 step=0 loss=2.1023 backend=hccl device=npu:0
+rank0 step=1 loss=2.1248 backend=hccl device=npu:0
+rank0 step=2 loss=2.1423 backend=hccl device=npu:0
+rank0 step=3 loss=2.0841 backend=hccl device=npu:0
+rank0 step=4 loss=2.1167 backend=hccl device=npu:0
+rank0 step=5 loss=2.0641 backend=hccl device=npu:0
+rank0 step=6 loss=2.1084 backend=hccl device=npu:0
+rank0 step=7 loss=2.1823 backend=hccl device=npu:0
+rank0 step=8 loss=2.0799 backend=hccl device=npu:0
+rank0 step=9 loss=2.0807 backend=hccl device=npu:0
+rank0 step=10 loss=2.1177 backend=hccl device=npu:0
+rank0 step=11 loss=2.0723 backend=hccl device=npu:0
+ASCEND_DDP_DONE pid=59312 probing=True backend=hccl torch_npu=True

@@ -1,0 +1,73 @@
+sending ctrl commands via unix socket...
+[C/C++] 0x7f5fde646714, file: :0
+	backtrace::backtrace::trace_unsynchronized::hd7d7e4df9aca7609
+
+[C/C++] 0x7f5fde64673e, file: :0
+	backtrace::backtrace::trace::hc00b82244579d89f
+
+[C/C++] 0x7f5fde5295b4, file: :0
+	probing_python::features::stack_tracer::SignalTracer::get_native_stacks::h8ec9d9a5067166aa
+
+[C/C++] 0x7f5fde52a638, file: :0
+	probing_python::features::stack_tracer::backtrace_signal_handler::h25aa2aabc4cc8038
+
+[C/C++] 0x7f5fde884da7, file: :0
+	signal_hook_registry::handler::hc7e212eb6056d52b
+
+[C/C++] 0x7f5fe231a7f8, file: :0
+	clock_nanosleep
+
+[C/C++] 0x55fdab3ad128, file: /usr/local/src/conda/python-3.12.11/Modules/timemodule.c:2239
+	pysleep
+
+[C/C++] 0x55fdab3ad128, file: /usr/local/src/conda/python-3.12.11/Modules/timemodule.c:425
+	time_sleep
+
+[Python] file: /root/probing_test_metax/scripts/metax_train.py:108 func: main
+	locals:
+
+[C/C++] 0x7f5fde5bec55, file: :0
+	std::thread::local::LocalKey<T>::with::h312b0127cccb709c
+
+[C/C++] 0x7f5fde5ad2d3, file: :0
+	probing_python::features::vm_tracer::rust_eval_frame::h9997dba7b64c41e3
+
+[C/C++] 0x55fdab28cdde, file: /usr/local/src/conda/python-3.12.11/Include/internal/pycore_call.h:92
+	_PyObject_VectorcallTstate
+
+[C/C++] 0x55fdab28cdde, file: /usr/local/src/conda/python-3.12.11/Objects/call.c:325
+	PyObject_Vectorcall
+
+[C/C++] 0x55fdab3658ca, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:1757
+	run_eval_code_obj
+
+[C/C++] 0x55fdab360585, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:1778
+	run_mod
+
+[C/C++] 0x55fdab35d620, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:1674
+	pyrun_file
+
+[C/C++] 0x55fdab35d2be, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:459
+	_PyRun_SimpleFileObject
+
+[C/C++] 0x55fdab35cfe4, file: /usr/local/src/conda/python-3.12.11/Python/pythonrun.c:78
+	_PyRun_AnyFileObject
+
+[C/C++] 0x55fdab359eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:361
+	pymain_run_file_obj
+
+[C/C++] 0x55fdab359eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:380
+	pymain_run_file
+
+[C/C++] 0x55fdab359eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:634
+	pymain_run_python
+
+[C/C++] 0x55fdab359eb2, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:714
+	Py_RunMain
+
+[C/C++] 0x55fdab315247, file: /usr/local/src/conda/python-3.12.11/Modules/main.c:768
+	Py_BytesMain
+
+[C/C++] 0x7f5fe225ee40, file: :0
+	__libc_start_main
+

@@ -1,0 +1,13 @@
+METAX_TRAIN preset=tiny pid=18426 device=cuda:0 cuda=True count=2 name=MetaX C550-PL backend=nccl probing=True
+attach_training_phases failed: AttributeError: module 'probing' has no attribute 'attach_training_phases'attach_training_phases failed: AttributeError: module 'probing' has no attribute 'attach_training_phases'
+
+params=664,960
+step=0 loss=5.6986 ppl=298.46 alloc_mb=138.1
+step=1 loss=5.6624 ppl=287.83 alloc_mb=138.1
+step=2 loss=5.6079 ppl=272.57 alloc_mb=138.1
+step=3 loss=5.6426 ppl=282.20 alloc_mb=138.1
+step=4 loss=5.5392 ppl=254.49 alloc_mb=138.1
+step=5 loss=5.4504 ppl=232.85 alloc_mb=138.1
+step=6 loss=5.5524 ppl=257.86 alloc_mb=138.1
+step=7 loss=5.4223 ppl=226.40 alloc_mb=138.1
+METAX_DONE pid=18426 preset=tiny ddp=True

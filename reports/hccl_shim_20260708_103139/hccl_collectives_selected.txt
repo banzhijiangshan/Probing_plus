@@ -1,0 +1,23 @@
+sending ctrl commands via unix socket...
+┌──────────────────┬───────────────────┬───────────────────┬───────────────────┐
+│ op_name          │ count             │ data_type         │ duration_ns       │
+├──────────────────┼───────────────────┼───────────────────┼───────────────────┤
+│ HcclAllGather    │                   │ 5                 │ 369749743         │
+│ HcclBroadcast    │                   │ 5                 │ 4328717           │
+│ HcclBroadcast    │                   │ 4                 │ 164811            │
+│ HcclAllReduce    │                   │ 4                 │ 6517576           │
+│ HcclBroadcast    │                   │ 2                 │ 235952            │
+│ HcclBroadcast    │                   │ 2                 │ 109761            │
+│ HcclAllReduce    │                   │ 4                 │ 129111            │
+│ HcclAllReduce    │                   │ 4                 │ 115231            │
+│ HcclAllReduce    │                   │ 4                 │ 112381            │
+│ HcclAllReduce    │                   │ 4                 │ 112141            │
+│ HcclAllReduce    │                   │ 4                 │ 109341            │
+│ HcclAllReduce    │                   │ 4                 │ 102741            │
+│ HcclAllReduce    │                   │ 4                 │ 110681            │
+│ HcclAllReduce    │                   │ 4                 │ 103050            │
+│ HcclAllReduce    │                   │ 4                 │ 111901            │
+│ HcclAllReduce    │                   │ 4                 │ 105751            │
+│ HcclAllReduce    │                   │ 4                 │ 104991            │
+│ HcclAllReduce    │                   │ 4                 │ 97321             │
+└──────────────────┴───────────────────┴───────────────────┴───────────────────┘

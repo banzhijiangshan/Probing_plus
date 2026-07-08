@@ -1,0 +1,5 @@
+/root/probing_src/PROBING_ASCEND910C_TEST_REPORT_zh.md
+/root/probing_src/PROBING_TEST_ASCEND_ADAPT_REPORT_zh.md
+/root/probing_test_kingsley/PROBING_TEST_ASCEND_REAL_TORCH_REPORT_zh.md
+/root/probing_test_kingsley/logs/ascend_20260707_143614/ASCEND_REPORT.md
+/root/probing_test_kingsley/logs/ascend_20260707_143748/ASCEND_REPORT.md
