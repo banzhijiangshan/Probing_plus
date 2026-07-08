@@ -1,0 +1,66 @@
+[
+  {
+    "name": "01_dashboard",
+    "url": "http://127.0.0.1:38185/?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks ANALYSIS Profiling Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Page snapshot GitHub ⌘K Investigate ? Run History (0) Dashboard Live CPU time (user / kernel) and process overview Updated 19:21:59 ",
+    "bytes": 90637,
+    "file": "01_dashboard.png"
+  },
+  {
+    "name": "02_training",
+    "url": "http://127.0.0.1:38185/training?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks ANALYSIS Profiling Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Page snapshot GitHub ⌘K Investigate ? Run History (0) Training Step timing, per-step breakdown, module hooks, and collective latency.",
+    "bytes": 90087,
+    "file": "02_training.png"
+  },
+  {
+    "name": "03_stacks",
+    "url": "http://127.0.0.1:38185/stacks?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks Default thread ✓ STACK default 26/26 shown · py 1 · rust 14 · native 11 Filter All Py Rs Nat Refresh ANALYSIS Profiling Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Page snapshot GitHub ⌘K Inve",
+    "bytes": 109293,
+    "file": "03_stacks.png"
+  },
+  {
+    "name": "04_profiling_pprof",
+    "url": "http://127.0.0.1:38185/profiling/pprof?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks ANALYSIS Profiling CPU (pprof) ✓ Torch flamegraph Chrome trace PyTorch timeline Ray timeline CPU SAMPLING CONTROLS Pprof Frequency 0 Hz Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Page snapshot G",
+    "bytes": 50774,
+    "file": "04_profiling_pprof.png"
+  },
+  {
+    "name": "05_profiling_torch",
+    "url": "http://127.0.0.1:38185/profiling/torch?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks ANALYSIS Profiling CPU (pprof) Torch flamegraph ✓ Chrome trace PyTorch timeline Ray timeline TORCH MODULES CONTROLS Torch Profiling Disabled Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Page snaps",
+    "bytes": 50852,
+    "file": "05_profiling_torch.png"
+  },
+  {
+    "name": "06_profiling_trace",
+    "url": "http://127.0.0.1:38185/profiling/trace?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks ANALYSIS Profiling CPU (pprof) Torch flamegraph Chrome trace ✓ PyTorch timeline Ray timeline CHROME TRACE CONTROLS Event Limit 1000 Reload Timeline Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Pag",
+    "bytes": 73898,
+    "file": "06_profiling_trace.png"
+  },
+  {
+    "name": "07_analytics",
+    "url": "http://127.0.0.1:38185/analytics?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks ANALYSIS Profiling Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Page snapshot GitHub ⌘K Investigate ? Run History (0) Analytics Browse tables, compose SQL, and inspect results Catalog Local global",
+    "bytes": 63504,
+    "file": "07_analytics.png"
+  },
+  {
+    "name": "08_spans",
+    "url": "http://127.0.0.1:38185/spans?pid=265578",
+    "ok": true,
+    "textStart": "Probing OVERVIEW Dashboard Investigate Stacks ANALYSIS Profiling Analytics Spans Training Pulsing SYSTEM Cluster Python TASKS Page snapshot GitHub ⌘K Investigate ? Run History (0) Spans Span tree with an aligned timeline lane — expand nodes to grow both views",
+    "bytes": 137185,
+    "file": "08_spans.png"
+  }
+]

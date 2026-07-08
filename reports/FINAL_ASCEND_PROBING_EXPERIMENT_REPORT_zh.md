@@ -186,14 +186,14 @@ HCCL DDP 训练用例通过，说明 Ascend 版 DDP 脚本能够使用 HCCL back
 
 这说明 Probing 对 DDP 训练的 Python 执行阶段仍然有效，不会因为多进程训练而完全失去观测能力。
 
-但 collective 相关观测仍有明显限制：
+早期 DDP 矩阵中，collective 相关观测仍有明显限制：
 
 - `python.comm_collective` 表存在。
 - 但在 torch-npu/HCCL DDP 训练中，该表没有记录到 collective 行。
 
-**这说明当前 Probing 对 HCCL collective 的 Python 侧 hook 或事件转换链路还没有完整覆盖 torch-npu/HCCL 的实际 collective 调用**，或者还需要额外启用 HCCL profiling shim 的真实运行链路。
+**这说明 Probing 原有偏 Python hook 的 collective 事件转换链路没有完整覆盖 torch-npu/HCCL 的实际调用路径**。后续补充实验中，通过 HCCL profiling shim 和新增的 `hccl.collectives` 表，已经可以观察到 HCCL 操作记录，包括 AllReduce、Broadcast 和 AllGather。也就是说，HCCL collective 观测已经从“训练可跑但通信不可见”推进到“底层 HCCL 操作可见”，但还需要继续扩展字段、rank 关联和耗时解释能力。
 
-因此，本次实验可以确认“HCCL DDP 训练能跑通”和“Python 训练阶段能被 Probing 观测”，但不能确认“每次 HCCL collective 都能被 Probing 记录为 collective 事件”。
+因此，本次实验可以确认“HCCL DDP 训练能跑通”“Python 训练阶段能被 Probing 观测”，以及“新增 HCCL 表能捕捉到一部分真实 HCCL collective 操作”。仍需谨慎的是，当前结果还不能说明每一次 collective 的完整上下文、耗时、rank 对齐关系都已经具备生产级诊断能力。
 
 ### 5. HCCL shim 单测结果
 
@@ -253,19 +253,17 @@ HCCL DDP 测试通过，并且 Probing 能看到 DDP 训练中的 Python trace e
 
 这些信息对排查 HCCL DDP 训练卡住问题很有帮助，尤其是在需要区分“Python 层没有走到 collective”还是“底层 collective 阻塞”时。
 
-### 4. HCCL collective 级别观测仍未完全打通
+### 4. HCCL collective 级别观测已初步打通，但仍需完善
 
-当前实验中，`python.comm_collective` 表虽然存在，但没有记录到 torch-npu/HCCL DDP 的 collective 行。
+早期实验中，`python.comm_collective` 表虽然存在，但没有记录到 torch-npu/HCCL DDP 的 collective 行。这说明旧的 Python 侧 collective hook 没有覆盖 torch-npu/HCCL 的真实路径。
 
-这说明当前版本的 Probing 还不能直接宣称已经支持完整 HCCL collective 级别观测。原因可能包括：
+补充开发和 16 卡实验后，新增的 `hccl.collectives` 表已经能够捕捉 HCCL 操作记录。当前观察到的 collective 类型包括：
 
-- torch-npu 的 distributed collective 没有走到当前 Python hook 覆盖的路径。
-- HCCL backend 的调用栈和 NCCL 不同，需要单独适配。
-- HCCL profiling shim 虽然能构建和通过单测，但没有在真实训练链路中被正确加载或触发。
-- 数据写入和 flush 时机需要额外处理。
-- collective 表的语义目前更偏向已有 CUDA/NCCL 路径，还没有完整映射 HCCL。
+- `HcclAllReduce`：80 条。
+- `HcclBroadcast`：4 条。
+- `HcclAllGather`：1 条。
 
-因此，本次实验对 HCCL collective 的结论应保持谨慎：HCCL DDP 能跑通，但 collective 明细观测还需要继续开发或验证。
+这说明 HCCL profiling shim 的真实训练链路已经可以产出有效数据。它和早期 `python.comm_collective` 为空的结果并不矛盾：前者是底层 HCCL 操作采集，后者是 Python 侧 collective 事件表。当前更准确的结论是：Probing 对 HCCL collective 的底层操作记录已经初步可用，但如果要做完整通信性能诊断，还需要继续补齐每条 collective 的耗时、rank 关联、step 对齐、张量规模、通信域等字段，并把这些信息和 Python 训练阶段联动起来。
 
 ### 5. Ascend 设备级 GPU 表支持不足
 
@@ -287,7 +285,7 @@ HCCL DDP 测试通过，并且 Probing 能看到 DDP 训练中的 Python trace e
 4. CUDA/NCCL 风格的测试脚本已经可以适配为 Ascend/HCCL 版本。
 5. 在具备 torch-npu 的服务器上，单进程 NPU 训练、manual span 训练、梯度累积训练和 HCCL DDP 训练均通过。
 6. HCCL DDP 训练本身能够跑通，Probing 也能观察到 DDP 训练中的 Python 层阶段。
-7. HCCL collective 明细采集尚未完全打通，`python.comm_collective` 在本次真实 HCCL DDP 中没有产生记录。
+7. HCCL collective 底层操作采集已经初步打通，`hccl.collectives` 能观察到 AllReduce、Broadcast、AllGather 等操作；但完整的耗时、rank 对齐和 step 关联仍需继续完善。
 8. Ascend NPU 的设备级利用率和显存利用率表支持仍不完整。
 
 用一句话概括：Probing 当前已经可以用于 Ascend torch-npu 训练的 Python 层诊断和训练阶段观测，但还不能完整替代面向 Ascend/HCCL 的底层 collective profiler 或 NPU 设备级性能采集工具。
@@ -296,9 +294,9 @@ HCCL DDP 测试通过，并且 Probing 能看到 DDP 训练中的 Python trace e
 
 后续如果要把 Probing 更完整地用于 Ascend 训练诊断，建议优先推进以下工作：
 
-1. 完善 HCCL collective hook。
+1. 完善 HCCL collective 诊断字段和解释逻辑。
 
-   需要确认 torch-npu/HCCL collective 的实际调用路径，并将其映射到 Probing 的 collective 数据模型中。目标是让 DDP、all-reduce、broadcast、all-gather、reduce-scatter 等操作能够稳定出现在 collective 表中。
+   当前已经能在 `hccl.collectives` 中看到 HCCL 操作记录，下一步应重点补齐耗时、rank、step、通信域、张量大小等字段，并将它们映射到 Probing 的 collective 数据模型中。目标是让 DDP、all-reduce、broadcast、all-gather、reduce-scatter 等操作不仅“可见”，而且能够用于解释慢 rank、通信瓶颈和跨 rank 不一致。
 
 2. 打通 HCCL profiling shim 的真实训练链路。
 
@@ -320,7 +318,7 @@ HCCL DDP 测试通过，并且 Probing 能看到 DDP 训练中的 Python trace e
 
    本次实验说明 HCCL DDP 训练成功不等于 collective 观测成功。后续报告中建议继续保留这种区分，避免把训练用例 PASS 误读为底层通信采集能力已经完整支持。
 
-## 七、最终判断
+## 七、阶段性判断
 
 本次测试达到预期目标，并且相比初始只验证工具构建的阶段，已经推进到了真实 torch-npu/HCCL 训练验证。
 
@@ -330,6 +328,162 @@ HCCL DDP 测试通过，并且 Probing 能看到 DDP 训练中的 Python trace e
 - Ascend/HCCL 测试脚本能真实跑通。
 - Python 层训练事件可以被有效采集。
 - HCCL DDP 可以完成训练。
-- collective 级别观测和 NPU 设备级指标仍是后续主要缺口。
+- collective 级别观测已经初步可见，NPU 设备级指标和更细粒度的通信解释仍是后续主要缺口。
 
-因此，Probing 当前适合用于 Ascend 训练的 Python 层行为诊断、训练阶段追踪和基础进程观测；如果要进一步用于 HCCL 通信性能分析和 NPU 设备性能分析，还需要继续补齐 HCCL collective 采集和 Ascend 设备指标采集能力。
+因此，Probing 当前适合用于 Ascend 训练的 Python 层行为诊断、训练阶段追踪、基础进程观测，以及初步的 HCCL collective 操作观察；如果要进一步用于 HCCL 通信性能分析和 NPU 设备性能分析，还需要继续补齐 collective 耗时解释、rank 对齐和 Ascend 设备指标采集能力。
+
+## 八、16 卡可视化补充实验
+
+为了让 Ascend 服务器上的结果更直观，本次又补充了一组 16 卡 DDP 对比实验。实验使用同一个小型 DDP 训练负载，分别在三种模式下运行：
+
+- 正常训练：不开 Probing，也不开 PyTorch profiler。
+- Probing 训练：开启 Probing，并加载 HCCL profiling shim。
+- PyTorch profiler 训练：开启 PyTorch profiler。
+
+三组实验使用相同模型、相同 step 数和相同随机种子。每个 rank 都记录每个 step 的 loss 和 step time，并在本地生成图表。
+
+### 1. 16 卡每步耗时热力图
+
+热力图文件：
+
+- `reports/ascend16_compare_20260708_153050/figures/step_time_heatmaps.png`
+
+这张图把 16 个 rank 按纵轴排列，把训练 step 按横轴排列，颜色表示每个 rank 在每个 step 上的耗时。
+
+从图中可以看到：
+
+- 三种模式下 16 个 rank 都有完整数据，说明 16 卡 DDP 训练实际跑通。
+- baseline 和 PyTorch profiler 模式主要在第 0 个 step 出现明显冷启动耗时，后续 step 较稳定。
+- Probing 模式在多数 step 上整体更亮，说明开启 Probing 后每步有更稳定的额外观测开销。
+- Probing 模式的颜色在 16 个 rank 之间比较一致，没有出现单个 rank 长期明显更慢的情况。
+
+这个结果说明，当前实验中没有观察到持久 straggler rank。Probing 带来的主要影响表现为整体 step time 上移，而不是只拖慢某一张 NPU。
+
+### 2. loss 和训练耗时对比
+
+对比图文件：
+
+- `reports/ascend16_compare_20260708_153050/figures/loss_and_overhead.png`
+
+统计结果如下，耗时统计去掉前 3 个 warmup step 后计算：
+
+| 模式 | 平均 step time | 中位数 step time | P95 step time | 平均 loss | 最终 loss | 相对 baseline 开销 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| baseline | 4.28 ms | 3.68 ms | 8.85 ms | 1.7402 | 0.0081 | 0.0% |
+| probing | 8.08 ms | 7.92 ms | 9.24 ms | 1.7402 | 0.0081 | +88.7% |
+| torch_profiler | 4.07 ms | 4.04 ms | 4.43 ms | 1.7402 | 0.0081 | -4.9% |
+
+loss 曲线在三种模式下完全重合，最终 loss 都约为 0.0081。这说明在这个小型 16 卡 DDP 负载中，Probing 和 PyTorch profiler 都没有改变训练的数值结果，模型收敛轨迹保持一致。
+
+耗时方面，Probing 模式的平均 step time 从 baseline 的 4.28 ms 上升到 8.08 ms，约增加 88.7%。这并不表示 Probing 在所有真实训练中都会带来接近翻倍开销，因为本实验的模型和 step 很小，单步计算时间只有几毫秒，任何固定观测成本都会显得很突出。更合理的解释是：在非常轻量的 microbenchmark 中，Probing 的观测成本已经可以被清晰测出来；在更大模型或更长 step 中，这部分固定开销占比通常会下降。
+
+PyTorch profiler 模式本次统计为 4.07 ms，略低于 baseline。这个差异很小，更可能来自短程 microbenchmark 的波动、warmup 切分和调度差异，不应解读为 profiler 能提升训练速度。它的主要意义是：在本次短测试里，PyTorch profiler 没有带来明显的训练时间膨胀。
+
+### 3. 16 个 rank 的平均耗时分布
+
+rank 分布图文件：
+
+- `reports/ascend16_compare_20260708_153050/figures/rank_step_time_distribution.png`
+
+这张图展示了 warmup 后每个 rank 的平均 step time。
+
+从图中可以看到：
+
+- baseline 模式下，各 rank 基本都在 4.3 ms 左右。
+- Probing 模式下，各 rank 基本都在 8.0 ms 左右。
+- PyTorch profiler 模式下，各 rank 基本都在 4.0 ms 左右。
+- 同一模式内 rank 间差异很小。
+
+这个结果进一步说明，本次 16 卡训练没有明显的 rank 间不均衡。Probing 的额外开销比较均匀地作用在所有 rank 上，因此它不会在这个测试里制造出假性的单 rank 慢卡现象。
+
+### 4. Probing 有效数据示例
+
+有效数据示例图文件：
+
+- `reports/ascend16_compare_20260708_153050/figures/probing_effective_data_examples.png`
+
+本次补充实验从 Probing 侧观察到的有效数据主要包括三类。
+
+第一类是 Probing table/schema。`probing tables` 能看到 `python`、`process`、`probing`、`cpu`、`gpu`、`cluster`、`hccl`、`rdma` 等 schema。其中 `python` schema 下的表最多，说明 Python 运行时、trace、backtrace、变量、torch trace 等观测入口已经注册成功。`process` schema 也可见，说明进程和环境相关信息具备查询入口。
+
+第二类是 Python trace event。实验中采集到的 trace event 包括：
+
+| 事件 | 类型 | 行数 |
+| --- | --- | ---: |
+| span_end | span_end | 80 |
+| forward | span_start | 20 |
+| backward | span_start | 20 |
+| optimizer | span_start | 20 |
+| train.step | span_start | 20 |
+
+这些事件对应训练循环中的关键阶段。它们说明 Probing 能够把训练 step、forward、backward、optimizer 等 Python 层阶段记录下来。对诊断训练卡住、step 不推进、某阶段过慢等问题，这类数据是最直接的入口。
+
+第三类是 HCCL collective。通过新增的 HCCL 采集链路，本次 16 卡实验中观察到：
+
+| HCCL 操作 | 行数 |
+| --- | ---: |
+| HcclAllReduce | 80 |
+| HcclBroadcast | 4 |
+| HcclAllGather | 1 |
+
+这说明 Probing 已经能够在 Ascend/HCCL 训练中捕捉到底层 collective 操作。AllReduce 数量最多，符合 DDP 梯度同步的典型特征；Broadcast 和 AllGather 数量较少，通常与初始化、参数同步或 DDP 内部元数据同步相关。
+
+这里需要区分两件事：`python.comm_collective` 在早期 DDP 测试中没有记录到 collective 行，说明原有 Python 侧 hook 没有覆盖 torch-npu/HCCL 的调用路径；但新的 `hccl.collectives` 表已经从 HCCL shim 侧捕捉到了真实 HCCL 操作。因此，当前 Probing 对 HCCL 的观测能力已经有了实质进展，但还需要继续补齐每条 collective 的耗时、step 归属、rank 对齐和张量规模等信息，才能支撑完整通信瓶颈分析。
+
+### 5. 补充实验结论
+
+16 卡可视化实验补充了四个重要结论。
+
+第一，16 卡 HCCL DDP 训练可以稳定跑通。所有 rank 都产生了完整 step 数据，loss 曲线正常下降并收敛，说明训练链路本身有效。
+
+第二，Probing 不影响训练数值结果。baseline、Probing、PyTorch profiler 三种模式的 loss 曲线重合，最终 loss 一致，说明 Probing 的观测逻辑没有改变本实验中的训练语义。
+
+第三，Probing 的观测开销在轻量模型中可明显测出。由于本实验单步计算很短，Probing 模式平均 step time 相比 baseline 增加约 88.7%。这个结果说明，如果目标是极小模型或毫秒级 step 的低开销在线观测，需要进一步优化采样频率、记录粒度和 flush 策略；如果目标是更大模型的故障诊断和阶段定位，这个开销占比可能会更低。
+
+第四，HCCL collective 已经可以被初步捕捉。`hccl.collectives` 中出现 AllReduce、Broadcast 和 AllGather，说明 HCCL 适配不再停留在“只能看到 Python 训练阶段”的层面，已经能够看到一部分底层通信操作。后续最值得继续推进的是把这些操作和 step、rank、耗时、张量规模连接起来，让它从“可见”变成“可解释”。
+
+## 九、最终判断
+
+综合基础能力验证、Ascend/HCCL 脚本适配、真实 torch-npu 训练矩阵和 16 卡补充实验，本次测试达到预期目标。
+
+当前可以明确确认：
+
+1. Probing 可以在 Ascend 服务器上用于 torch-npu 训练进程观测。
+2. 单进程训练、manual span、梯度累积训练和 HCCL DDP 训练均已验证通过。
+3. 16 卡 DDP 训练可以稳定运行，所有 rank 都能产出完整 step 数据。
+4. Probing 能记录 Python trace event、训练阶段、backtrace、process/env 相关表和 HCCL collective 操作。
+5. Probing 不改变本实验中的训练数值结果，三种模式 loss 曲线重合，最终 loss 一致。
+6. Probing 在毫秒级轻量训练 step 中会带来可见开销，本次 16 卡实验中平均 step time 相比 baseline 增加约 88.7%。
+7. HCCL collective 已经能通过 `hccl.collectives` 初步捕捉，但完整通信性能诊断还需要补齐耗时、rank、step、张量规模等上下文。
+
+因此，Probing 当前已经适合用于 Ascend 训练的 Python 层诊断、训练阶段追踪、基础进程观测和初步 HCCL collective 可见性验证。若目标是进一步定位 HCCL 通信瓶颈或 NPU 设备级性能问题，还需要继续增强 HCCL collective 明细解释和 Ascend 设备指标采集能力。
+
+## 十、Probing 内置可视化复验
+
+在离线图表实验之后，又使用 Probing 自带的可视化能力重新运行了一组 Ascend 16 卡 HCCL DDP 训练。复验结果保存在：
+
+- `reports/ascend16_builtin_viz_20260708_161834/`
+- `reports/ASCEND_PROBING_BUILTIN_VISUALIZATION_REPORT_zh.md`
+
+本次复验不以外部 matplotlib 图为主要依据，而是导出 Probing 自带 Web/API 和 CLI 可视化产物，包括 Training step matrix、Chrome trace、cluster nodes、CPU pprof flamegraph、Torch module flamegraph API 和 HCCL collective 查询结果。
+
+复验结果如下：
+
+| 项目 | 结果 |
+| --- | --- |
+| 16 卡训练 | 成功，16 个 rank、20 个 step、共 320 条 rank-step 训练记录 |
+| Training step matrix | 成功，cluster matrix 返回 320 个样本，rank_count=16，step_count=20，nodes_failed=0 |
+| Chrome trace | 成功，导出 160 个 traceEvents |
+| Cluster nodes | 成功，能看到 rank 0-15，共 16 个节点 |
+| HCCL collective | 成功，捕捉到 HcclAllReduce 80 条、HcclBroadcast 4 条、HcclAllGather 1 条 |
+| CPU pprof flamegraph | 成功，生成 HTML 和 JSON，pprof total samples=1893，frames=17003，dropped=0 |
+| Torch module flamegraph | API 可访问，但没有样本，返回 `No torch profiling samples collected` |
+| Web UI 静态页面 | 当前远端源码安装未包含前端静态资源，根路径提示需要先构建 frontend |
+
+这次复验说明，Probing 自带可视化后端在 Ascend 16 卡训练中是可用的。尤其是 Training step matrix 可以直接返回 16 rank × 20 step 的矩阵数据，Chrome trace 可以导出训练阶段 timeline，CPU pprof flamegraph 可以生成可打开的 HTML/JSON，cluster nodes 能识别完整 16 rank，HCCL collective 表也继续可见。
+
+需要注意的是，Training step matrix 的 duration 来自 Probing `train.step` span，表示 Probing 视角下的训练阶段耗时；训练脚本自己的 step time 包含 barrier 和 NPU synchronize，因此二者数值不同是合理的。复验中 matrix 的 warmup 后平均 duration 约为 4.62 ms，而训练脚本端到端计时约为 8.95 ms。
+
+Torch module flamegraph 在当前 torch-npu 环境下没有得到有效样本。此前尝试开启 `PROBING_TORCH_PROFILING=on` 会触发 TorchProbe 配置失败并导致 worker abort，因此本次复验主动关闭了该开关。这个结果说明 CPU pprof flamegraph 可用于当前环境，但 Torch module flamegraph 还需要针对 torch-npu 做兼容性修复。
+
+因此，最终结论可以进一步更新为：Probing 不仅能在 Ascend 训练中采集 SQL 表和 trace 数据，也能通过自身内置可视化后端生成可用的 step matrix、Chrome trace、cluster nodes 和 CPU flamegraph 结果；完整浏览器 Web UI 截图和 Torch module flamegraph 仍受当前前端资源构建状态和 torch-npu 兼容性限制。
